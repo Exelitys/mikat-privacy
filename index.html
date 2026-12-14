@@ -6,7 +6,7 @@
   <title>Mikat — Gizlilik Politikası / Privacy Policy</title>
   <meta
     name="description"
-    content="Mikat (com.sarpion.mikat) Android uygulaması için Türkçe ve İngilizce gizlilik politikası. Verified privacy policy covering Firebase, location, third-party APIs, cloud backup, deletion, AdMob/UMP, KVKK and GDPR disclosures."
+    content="Mikat (com.sarpion.mikat) Android ve iOS uygulamaları için Türkçe ve İngilizce gizlilik politikası. Verified privacy policy covering Firebase, Cloudflare Workers, location, third-party APIs, cloud backup, deletion, AdMob/UMP, KVKK and GDPR disclosures."
   />
   <link rel="canonical" href="https://exelitys.github.io/mikat-privacy/" />
   <meta name="color-scheme" content="light dark" />
@@ -393,23 +393,23 @@
     <!-- ==================== TURKISH ==================== -->
     <section id="panel-tr" class="panel" lang="tr">
       <article class="hero">
-        <span class="badge badge-active">Doğrulanmış Sürüm: 0.9.9 (Beta)</span>
+        <span class="badge badge-active">Doğrulanmış Sürüm: 0.9.12 (Android &amp; iOS)</span>
         <h1>Mikat Gizlilik Politikası</h1>
         <p>
-          Bu gizlilik politikası, <strong>Mikat</strong> Android uygulamasında (paket kimliği:
-          <code>com.sarpion.mikat</code>) şu anda aktif olan veri işleme faaliyetlerini,
-          isteğe bağlı bulut ve hata raporlama özelliklerini ve henüz ticari olarak
-          etkinleştirilmemiş planlanan bileşenleri şeffaf biçimde açıklar.
+          Bu gizlilik politikası, <strong>Mikat</strong> Android ve iOS uygulamalarında (paket/bundle
+          kimliği: <code>com.sarpion.mikat</code>) yer alan veri işleme faaliyetlerini, isteğe bağlı
+          bulut ve hata raporlama özelliklerini, ödeme doğrulama altyapısını ve henüz canlıya
+          alınmamış bileşenleri şeffaf biçimde açıklar.
         </p>
 
         <div class="meta-grid">
           <div class="meta-item">
             <strong>Veri Sorumlusu / Geliştirici</strong>
-            Sarpion (Beta geliştirici markası)
+            Mikat’ı Sarpion adıyla yayımlayan bireysel geliştirici
           </div>
           <div class="meta-item">
             <strong>Uygulama Kimliği</strong>
-            <code>com.sarpion.mikat</code> (v0.9.9)
+            <code>com.sarpion.mikat</code> (v0.9.12)
           </div>
           <div class="meta-item">
             <strong>İletişim &amp; Başvuru E-postası</strong>
@@ -417,7 +417,7 @@
           </div>
           <div class="meta-item">
             <strong>Son Güncelleme</strong>
-            7 Aralık 2026
+            14 Aralık 2026
           </div>
         </div>
 
@@ -425,15 +425,14 @@
           <strong>Veri Sorumlusu Şeffaflık Notu:</strong> Mevcut beta derlemesinde yayıncı marka
           <strong>Sarpion</strong> ve doğrudan iletişim adresi
           <a href="mailto:sarpiondev@gmail.com">sarpiondev@gmail.com</a> olarak sunulmaktadır.
-          Resmî ticari ünvan/gerçek kişi tam adı, tebligat adresi ve varsa AB/Birleşik Krallık
+          Bireysel geliştiricinin tam adı, tebligat adresi ve varsa AB/Birleşik Krallık
           temsilcisi bilgileri mevcut derleme öncesi kesinleştirilmemiş olup ticari mağaza yayını
           öncesinde bu sayfada tamamlanacaktır.
         </div>
 
         <div class="callout">
           <strong>Özel Nitelikli Kişisel Veri Bilgilendirmesi:</strong> Mikat içerisindeki namaz
-          takibi, kaza kayıtları, zikir sayımları, oruç durumu, Kur’an okuma ilerlemesi ve favori
-          camiler gibi kayıtlar kişinin <strong>dini inancı ve ibadet pratiği</strong> hakkında
+          takibi, kaza kayıtları, zikir sayımları, oruç durumu, Kur’an okuma ilerlemesi gibi kayıtlar kişinin <strong>dini inancı ve ibadet pratiği</strong> hakkında
           bilgi ortaya çıkarabilir (KVKK m. 6 / GDPR m. 9 kapsamında özel nitelikli kişisel veri).
           Bu kayıtlar varsayılan olarak yalnızca cihazınızda tutulur; açık rızanız olmadan buluta
           gönderilmez ve hiçbir zaman reklam hedeflemesi için kullanılmaz.
@@ -540,8 +539,7 @@
           <li>
             <strong>Cihazda saklanan veriler:</strong> Seçili şehir/konum etiketi, uygulama tema ve
             dil tercihleri, bildirim ayarları, günlük namaz işaretlemeleri, kaza takibi, zikir
-            sayıları, oruç kayıtları, Kur’an okuma ilerlemesi, ayet yer imleri, favori dualar ve
-            favori camiler cihazınızdaki yerel depolamada (<code>SharedPreferences</code> ve uygulama
+            sayıları, oruç kayıtları, Kur’an okuma ilerlemesi, ayet yer imleri, favori dualar cihazınızdaki yerel depolamada (<code>SharedPreferences</code> ve uygulama
             içi önbellek dosyaları) saklanır.
           </li>
           <li>
@@ -559,11 +557,12 @@
         <p>Uygulamada yalnızca aşağıdaki Google Firebase bileşenleri doğrulanmıştır:</p>
         <ul>
           <li>
-            <strong>Firebase Authentication &amp; Google ile Giriş (İsteğe Bağlı):</strong> Yalnızca
-            isteğe bağlı üyelik oluşturduğunuzda veya giriş yaptığınızda e-posta adresiniz,
+            <strong>Firebase Authentication, Google ve Apple ile Giriş (İsteğe Bağlı):</strong>
+            Yalnızca isteğe bağlı üyelik oluşturduğunuzda veya giriş yaptığınızda e-posta adresiniz,
             oluşturulan hesap kimliğiniz (<code>uid</code>), görünen adınız (varsa), giriş
-            yönteminiz (e-posta/şifre veya Google) ve e-posta doğrulama durumunuz işlenir. Google ile
-            girişte kimlik doğrulama Google Hesapları üzerinden yürütülür.
+            yönteminiz (e-posta/şifre, Google veya iOS’ta Apple ile Giriş) ve e-posta doğrulama
+            durumunuz işlenir. Google veya Apple ile girişte kimlik doğrulama ilgili sağlayıcı
+            üzerinden yürütülür.
           </li>
           <li>
             <strong>Cloud Firestore ile Bulut Yedekleme (Varsayılan Kapalı / Açık Rıza):</strong>
@@ -581,15 +580,11 @@
                 (<code>MIKAT1:</code> gzip + base64url, en fazla 512 KB) yedek paketi saklanır.
               </li>
               <li>
-                <strong>Senkronizasyon kapatıldığında mevcut sunucu yedeğinin durumu (kaynak koddan doğrulandı):</strong>
-                <em>İsteğe bağlı bulut senkronizasyonu</em> anahtarı kapatıldığında uygulama
-                <code>/users/{uid}</code> belgesinde <code>cloudSyncOptIn: false</code> olarak
-                güncelleme yapar ve sonraki bulut yüklemelerini durdurur; ancak
-                <strong><code>/users/{uid}/backups/latest</code> altında daha önce oluşturulmuş
-                mevcut bulut yedeği otomatik olarak silinmez.</strong> Mevcut yedeği sunucudan kalıcı
-                olarak kaldırmak için uygulama içinden kalıcı hesap silme akışını çalıştırmanız
-                veya <a href="mailto:sarpiondev@gmail.com">sarpiondev@gmail.com</a> adresine
-                silme talebi göndermeniz gerekir.
+                <strong>Senkronizasyon kapatıldığında mevcut sunucu yedeğinin durumu:</strong>
+                <em>İsteğe bağlı bulut senkronizasyonu</em> anahtarı kapatıldığında uygulama yeni
+                yüklemeleri durdurur ve kullanıcıya mevcut <code>/users/{uid}/backups/latest</code>
+                yedeğini de hemen silme seçeneği sunar. Ayrıca hesap ekranındaki <em>Bulut yedeğini
+                sil</em> düğmesiyle hesabınızı silmeden yalnızca bulut yedeğinizi kaldırabilirsiniz.
               </li>
               <li>
                 <strong>Güvenlik ve şifreleme:</strong> Veriler aktarım sırasında HTTPS/TLS ve
@@ -641,7 +636,7 @@
           </li>
           <li>
             <strong>Kullanım amacı:</strong> Alınan veya seçilen koordinatlar yalnızca namaz
-            vakitlerinin, kıble açısının, yakındaki camilerin, yerel hava durumunun ve saat
+            vakitlerinin, kıble açısının, yerel hava durumunun ve saat
             diliminin (Türkiye dışı konumlarda Android Geocoder ve AlAdhan üzerinden) hesaplanması
             için kullanılır. Konum bilgisi reklam hedeflemesi amacıyla paylaşılmaz.
           </li>
@@ -693,11 +688,12 @@
                 </td>
               </tr>
               <tr>
-                <td><strong>OpenStreetMap Overpass API</strong><br /><code>overpass-api.de</code></td>
-                <td>Yakındaki camiler arama özelliği</td>
+                <td><strong>Mikat API Worker (Cloudflare Workers)</strong><br /><code>mikat-api.muhammedeminsarp.workers.dev</code></td>
+                <td>Satın alma doğrulama (Google Play / Apple StoreKit), hak senkronizasyonu ve hesap silme</td>
                 <td>
-                  Yalnızca yakındaki camiler ekranı açıldığında enlem, boylam ve arama yarıçapı
-                  gönderilir (ODbL 1.0); sonuçlar cihazda önbelleklenir.
+                  Firebase ID belirteci, mağaza satın alma belirteci/JWS kaydı ve hız sınırlama ile
+                  sunucu gözlemlenebilirliği (observability) kapsamında teknik ağ/IP bilgileri
+                  işlenir.
                 </td>
               </tr>
               <tr>
@@ -770,9 +766,9 @@
                 reklam ağıyla paylaşılmaz.
               </li>
               <li>
-                Reklam alanları yalnızca Ana sayfa altı yerel kart ve Ayarlar altı banner ile
-                sınırlıdır; geçiş (interstitial), ödüllü (rewarded) ve açılış (app open) reklamı
-                <strong>yoktur</strong>.
+                Reklam alanları yalnızca ibadet dışı yüzeylerle (alt sabit banner / ayarlar bannerı
+                ve doğal ekran geçişlerinde sınırlı <strong>interstitial</strong> — günlük tavan ve
+                bekleme süreli) sınırlıdır; ödüllü (rewarded) ve açılış (app open) reklamı yoktur.
               </li>
               <li>
                 Kur’an okuma, kıble, zikirmatik, dualar, ezber, namaz rehberleri ve ezan/tilavet
@@ -808,10 +804,10 @@
               açık yayın kararı ile etkinleştirilecektir.
             </li>
             <li>
-              <strong>Google Play Faturalandırma (Mikat Plus &amp; Ömür Boyu Reklamsız):</strong>
-              İstemci tarafında <code>billing-ktx:9.1.0</code> köprüsü hazırdır; ancak ticari
-              abonelik ürünleri ve sunucu tarafı satın alma doğrulama Cloud Functions uç noktaları
-              henüz aktif değildir.
+              <strong>Google Play Faturalandırma ve Apple StoreKit (Mikat Plus &amp; Ömür Boyu Reklamsız):</strong>
+              Android’de <code>billing-ktx:9.1.0</code>, iOS’ta StoreKit ve sunucu tarafında
+              Cloudflare Workers (<code>mikat-api.muhammedeminsarp.workers.dev</code>) makbuz
+              doğrulama altyapısı aktiftir; canlı ticari satış mağaza onayı sonrasında açılır.
             </li>
             <li>
               <strong>Uzaktan Yapılandırma / Yönetici Doğrulama Uç Noktaları:</strong> Üretim
@@ -832,19 +828,20 @@
           </li>
           <li>
             <strong>Uygulama İçi Kalıcı Hesap ve Bulut Verisi Silme:</strong> <em>Ayarlar &gt; Hesap
-            ve profil &gt; Hesabı ve verileri sil</em> seçeneği önce Cloud Firestore’daki kullanıcı
-            profilini ve yedek belgelerini siler, ardından Firebase Authentication hesabını kalıcı
-            olarak kaldırır (güvenlik gerektirirse yeniden giriş ister; bulut silme başarısız olursa
-            sahipsiz veri bırakmamak için işlemi durdurur). Cihazdaki yerel kayıtların silinip
-            silinmeyeceği ayrıca seçilir.
+            ve profil &gt; Hesabı ve verileri sil</em> seçeneği sunucu uç noktası
+            (<code>/v1/account/delete</code>) aracılığıyla Cloud Firestore’daki profil, yedek ve hak
+            belgelerini, ardından Firebase Authentication hesabını kalıcı olarak siler (Apple ile
+            girişte token iptali denenir; başarısızsa manuel yönlendirme gösterilir). Sahtecilik
+            önleme ve aynı mağaza hesabıyla satın alma kurtarma amacıyla
+            <code>billingTokens</code> kaydı kişisel verilerden arındırılarak yalnızca tek yönlü
+            özet anahtar ve <code>accountDeleted: true</code> bayrağıyla tutulur;
+            <code>accountDeletions</code> silme makbuzu ise 24 saat sonra zamanlanmış görevle
+            otomatik silinir. Cihazdaki yerel kayıtların (namaz, kaza, zikir, oruç, ezber, takvim hatırlatmaları ve konum) temizlenmesi ayrı onay kutusuyla sunulur.
           </li>
           <li>
-            <strong>Bulut Senkronizasyonunu Kapatma Farkı:</strong> Yalnızca senkronizasyon anahtarını
-            kapatmak yeni eşitlemeleri durdurur; önceden oluşturulmuş bulut yedeğini silmez. Yalnızca
-            bulut yedeğinin veya tüm hesabın silinmesini istemek için hesap silme akışını
-            kullanabilir ya da kayıtlı e-posta adresinizden
-            <a href="mailto:sarpiondev@gmail.com">sarpiondev@gmail.com</a> adresine yazabilirsiniz
-            (güvenlik için şifre, doğrulama kodu, ibadet geçmişi veya tam GPS paylaşmayın).
+            <strong>Bulut Yedeğini Hesabı Silmeden Kaldırma:</strong> <em>Ayarlar &gt; Hesap ve
+            profil</em> ekranında senkronizasyonu kapatırken mevcut bulut yedeğini silmeyi
+            seçebilir veya doğrudan <em>Bulut yedeğini sil</em> düğmesini kullanabilirsiniz.
           </li>
           <li>
             <strong>KVKK m. 11 ve GDPR m. 15–22 Kapsamındaki Haklarınız:</strong> İlgili mevzuatın
@@ -876,16 +873,19 @@
             yayın öncesi mevcut beta aşamasında, KVKK m. 9 (2024 değişikliği) uyarınca KVK Kurumu’na
             bildirilmiş Standart Sözleşmeler veya GDPR Bölüm V kapsamında kesinleştirilmiş ticari
             aktarım sözleşmesi/etki değerlendirmesi (DPA/SCC/TIA) kayıtları henüz tamamlanmamış ve bu
-            politikada doğrulanmış hukuki güvence olarak ileri sürülmemektedir. Bulut tabanlı
+            politikada doğrulanmış hukuki güvence olarak ileri sürülmemektedir. Google ve Cloudflare için KVKK aktarım talepleri yanıt bekliyor. Bulut tabanlı
             özellikler (üyelik, bulut yedekleme, isteğe bağlı hata raporlama) tamamen isteğe
             bağlıdır; kesin ticari aktarım güvenceleri ticari yayın öncesinde tamamlanıp bu metinde
             yayınlanacaktır.
           </li>
           <li>
             <strong>Saklama süreleri:</strong> Yerel veriler siz silene veya uygulamayı kaldırana
-            kadar cihazda tutulur. Cloud Firestore yedekleri hesap ve bulut verisi silinene kadar
-            saklanır (yalnızca anahtarın kapatılması mevcut yedeği silmez). Crashlytics açık ise
-            raporlar Google Firebase’in varsayılan saklama penceresine (90 gün) tabidir.
+            kadar cihazda tutulur. Cloud Firestore yedekleri siz silene veya hesabınızı kapatana
+            kadar saklanır. Hesap silme sonrası <code>accountDeletions</code> makbuzu 24 saat içinde
+            otomatik silinir; anonimleştirilmiş <code>billingTokens</code> anahtarı yalnızca satın
+            alma bütünlüğü/kurtarma için tutulur. Crashlytics açık ise raporlar Google Firebase’in
+            varsayılan saklama penceresine (90 gün), Cloudflare Workers gözlemlenebilirlik kayıtları
+            ise Cloudflare’ın ücretsiz katman günlük saklama penceresine tabidir.
           </li>
         </ul>
       </section>
@@ -907,23 +907,23 @@
     <!-- ==================== ENGLISH ==================== -->
     <section id="panel-en" class="panel" lang="en" hidden>
       <article class="hero">
-        <span class="badge badge-active">Verified Version: 0.9.9 (Beta)</span>
+        <span class="badge badge-active">Verified Version: 0.9.12 (Android &amp; iOS)</span>
         <h1>Mikat Privacy Policy</h1>
         <p>
-          This privacy policy transparently describes the data processing activities currently
-          active in the <strong>Mikat</strong> Android app (package ID:
-          <code>com.sarpion.mikat</code>), optional cloud and diagnostic features, and planned
-          commercial features that are not yet active.
+          This privacy policy transparently describes the data processing activities in the
+          <strong>Mikat</strong> Android and iOS apps (package/bundle ID:
+          <code>com.sarpion.mikat</code>), optional cloud and diagnostic features, receipt
+          verification backend, and features pending commercial activation.
         </p>
 
         <div class="meta-grid">
           <div class="meta-item">
             <strong>Data Controller / Developer</strong>
-            Sarpion (Beta developer brand)
+            The individual developer who publishes Mikat under the name Sarpion
           </div>
           <div class="meta-item">
-            <strong>Package ID</strong>
-            <code>com.sarpion.mikat</code> (v0.9.9)
+            <strong>Package / Bundle ID</strong>
+            <code>com.sarpion.mikat</code> (v0.9.12)
           </div>
           <div class="meta-item">
             <strong>Contact &amp; Privacy Requests</strong>
@@ -931,7 +931,7 @@
           </div>
           <div class="meta-item">
             <strong>Last Updated</strong>
-            December 7, 2026
+            December 14, 2026
           </div>
         </div>
 
@@ -939,7 +939,7 @@
           <strong>Data Controller Transparency Note:</strong> In the current pre-commercial beta,
           the publisher brand is <strong>Sarpion</strong> and the direct contact address is
           <a href="mailto:sarpiondev@gmail.com">sarpiondev@gmail.com</a>. Formal statutory
-          controller details (full legal entity or individual name, postal address, and EU/UK
+          controller details (the individual developer’s full name, postal address, and EU/UK
           representative where required) are not finalized in this beta release and will be published
           here prior to commercial launch.
         </div>
@@ -947,7 +947,7 @@
         <div class="callout">
           <strong>Special-Category Religious Data Notice:</strong> Records inside Mikat—such as
           prayer tracking, missed-prayer (qada) logs, dhikr counts, fasting history, Quran reading
-          progress, bookmarks, and favorite mosques—can reveal information about your
+          progress and bookmarks—can reveal information about your
           <strong>religious beliefs and practices</strong> (special-category data under KVKK Art. 6
           and GDPR Art. 9). These records stay strictly on your device by default, are never
           uploaded without your explicit opt-in, and are never used for ad targeting.
@@ -1054,8 +1054,7 @@
           <li>
             <strong>Stored on your device:</strong> Selected city/location label, theme and language
             preferences, reminder preferences, daily prayer checkmarks, qada logs, dhikr counts,
-            fasting logs, Quran reading progress, verse bookmarks, favorite duas, and favorite
-            mosques are stored locally in Android app storage (<code>SharedPreferences</code> and
+            fasting logs, Quran reading progress, verse bookmarks and favorite duas are stored locally in Android app storage (<code>SharedPreferences</code> and
             local cache files).
           </li>
           <li>
@@ -1073,10 +1072,10 @@
         <p>Only the following Google Firebase components are present in the codebase:</p>
         <ul>
           <li>
-            <strong>Firebase Authentication &amp; Google Sign-In (Optional):</strong> Only if you
-            choose to register or sign in, Firebase Authentication processes your email address,
-            account identifier (<code>uid</code>), optional display name, sign-in method (Email or
-            Google), and email verification status. Google Sign-In authenticates via Google.
+            <strong>Firebase Authentication, Google &amp; Apple Sign-In (Optional):</strong> Only if
+            you choose to register or sign in, Firebase Authentication processes your email address,
+            account identifier (<code>uid</code>), optional display name, sign-in method (Email,
+            Google, or Sign in with Apple on iOS), and email verification status.
           </li>
           <li>
             <strong>Cloud Firestore Backup (Strictly Opt-In, Default OFF):</strong> Cloud Sync is
@@ -1094,14 +1093,11 @@
                 base64url JSON, max 512 KB) containing worship logs and app settings.
               </li>
               <li>
-                <strong>What happens when you turn OFF Cloud Sync (verified in source code):</strong>
-                Switching OFF <em>Optional cloud sync</em> updates <code>cloudSyncOptIn: false</code>
-                on <code>/users/{uid}</code> and stops future uploads, <strong>but does not
-                automatically delete any pre-existing backup document at
-                <code>/users/{uid}/backups/latest</code> in Cloud Firestore.</strong> To permanently
-                delete existing cloud backups in v0.9.9, use in-app permanent account deletion or
-                send a deletion request to
-                <a href="mailto:sarpiondev@gmail.com">sarpiondev@gmail.com</a>.
+                <strong>Turning OFF Cloud Sync &amp; deleting cloud backups:</strong> Turning OFF
+                <em>Optional cloud sync</em> stops future uploads and prompts you whether to delete
+                your existing <code>/users/{uid}/backups/latest</code> backup immediately. You can
+                also use the dedicated <em>Delete cloud backup</em> action in Account settings
+                without deleting your account.
               </li>
               <li>
                 <strong>Encryption accuracy:</strong> Cloud backups are protected in transit via
@@ -1154,7 +1150,7 @@
           </li>
           <li>
             <strong>Purpose:</strong> Location coordinates are used solely to calculate prayer
-            times, Qibla bearing, nearby mosques, local weather, and time zone detection (via Android
+            times, Qibla bearing, local weather, and time zone detection (via Android
             Geocoder and AlAdhan outside Türkiye). Location is never used for advertising targeting.
           </li>
         </ul>
@@ -1203,11 +1199,11 @@
                 </td>
               </tr>
               <tr>
-                <td><strong>OpenStreetMap Overpass API</strong><br /><code>overpass-api.de</code></td>
-                <td>Nearby mosques search</td>
+                <td><strong>Mikat API Worker (Cloudflare Workers)</strong><br /><code>mikat-api.muhammedeminsarp.workers.dev</code></td>
+                <td>Receipt verification (Google Play / Apple StoreKit), entitlement sync, and account deletion</td>
                 <td>
-                  Latitude, longitude, and search radius are sent only when you open Nearby Mosques
-                  (ODbL 1.0); results are cached locally.
+                  Processes Firebase ID tokens, store purchase tokens/JWS records, and technical
+                  network/IP metadata for rate limiting and Worker observability.
                 </td>
               </tr>
               <tr>
@@ -1277,8 +1273,9 @@
                 networks.
               </li>
               <li>
-                Ad slots are limited to a Home-bottom Native card and Settings-footer Banner. There
-                are <strong>zero</strong> Interstitial, Rewarded, or App Open ads.
+                Ad slots are limited to non-worship surfaces (anchored/settings banners and
+                frequency-capped <strong>Interstitial</strong> ads at natural screen transitions).
+                There are no Rewarded or App Open ads.
               </li>
               <li>
                 Strictly blocked on Quran reader, Qibla, Dhikr/Zikirmatik, Duas, Ezber, Worship
@@ -1314,9 +1311,11 @@
               explicit release toggle.
             </li>
             <li>
-              <strong>Google Play Billing (Mikat Plus &amp; Lifetime Ad-Free):</strong> Client bridge
-              (<code>billing-ktx:9.1.0</code>) exists in code, but commercial SKUs and server-side
-              receipt verification endpoints are not yet active.
+              <strong>Google Play Billing &amp; Apple StoreKit (Mikat Plus &amp; Lifetime Ad-Free):</strong>
+              Client bridges (<code>billing-ktx:9.1.0</code> on Android, StoreKit on iOS) and
+              Cloudflare Workers receipt verification
+              (<code>mikat-api.muhammedeminsarp.workers.dev</code>) are implemented; live commercial
+              sales activate upon store release.
             </li>
             <li>
               <strong>Remote Configuration &amp; Admin Verification Endpoints:</strong> Production
@@ -1336,18 +1335,19 @@
           </li>
           <li>
             <strong>In-App Permanent Deletion:</strong> <em>Settings &gt; Account and profile &gt;
-            Delete account and data</em> deletes your Firestore profile and backup documents first,
-            then permanently deletes your Firebase Authentication account (prompting for
-            re-authentication if required, and halting if cloud deletion fails so no orphaned cloud
-            records remain). Clearing on-device worship logs is offered as a separate checkbox.
+            Delete account and data</em> calls <code>/v1/account/delete</code> to erase your
+            Firestore profile, backups, and entitlements, then permanently deletes your Firebase
+            Authentication account (attempting Apple token revocation for Sign in with Apple). For
+            anti-fraud and store purchase recovery, <code>billingTokens</code> is stripped of PII
+            to a one-way hashed receipt key with <code>accountDeleted: true</code>, and the
+            <code>accountDeletions</code> receipt is purged automatically after 24 hours. Clearing
+            on-device data (prayer logs, qada, dhikr, fasting, ezber, calendar
+            reminders, and location keys) is offered as a separate checkbox.
           </li>
           <li>
-            <strong>Disabling Cloud Sync vs. Deleting Backups:</strong> Turning OFF the Cloud Sync
-            toggle only prevents future syncs and leaves any prior backup at
-            <code>/users/{uid}/backups/latest</code> in Firestore until you run permanent account
-            deletion in-app or request deletion by emailing
-            <a href="mailto:sarpiondev@gmail.com">sarpiondev@gmail.com</a> from your registered
-            account email (never send passwords, verification codes, worship records, or exact GPS).
+            <strong>Deleting Cloud Backups Without Deleting Your Account:</strong> In <em>Settings
+            &gt; Account and profile</em>, turning OFF Cloud Sync offers immediate cloud backup
+            deletion, and a dedicated <em>Delete cloud backup</em> button is available anytime.
           </li>
           <li>
             <strong>Your Rights (KVKK Art. 11 &amp; GDPR Art. 15–22):</strong> Where applicable
@@ -1378,16 +1378,18 @@
             Standard Contractual Clauses notified to the Turkish Personal Data Protection Authority)
             and verified commercial GDPR Chapter V transfer documentation (such as finalized vendor
             DPA/SCC/TIA verification) have not yet been completed and are not claimed as active
-            guarantees here. All cloud-based features (accounts, cloud backup, optional crash
+            guarantees here. Responses from Google and Cloudflare to KVKK transfer requests are pending. All cloud-based features (accounts, cloud backup, optional crash
             reports) remain strictly optional, and commercial transfer safeguards will be finalized
             and documented here prior to commercial release.
           </li>
           <li>
             <strong>Retention:</strong> Local data remains on your device until cleared or
-            uninstalled. Cloud Firestore backups remain until you delete your account or cloud data
-            (simply disabling Cloud Sync does not auto-delete existing backups). If Crashlytics is
-            enabled, crash reports follow Firebase Crashlytics’ standard retention period (default
-            90 days).
+            uninstalled. Cloud Firestore backups remain until you delete your cloud backup or
+            account. Post-deletion <code>accountDeletions</code> receipts are purged within 24
+            hours; anonymized <code>billingTokens</code> keys are retained only for purchase
+            integrity/recovery. If Crashlytics is enabled, reports follow Firebase Crashlytics’
+            default 90-day retention; Cloudflare Workers observability logs follow Cloudflare’s
+            free-tier log retention window.
           </li>
         </ul>
       </section>
