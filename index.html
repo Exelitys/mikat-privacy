@@ -6,7 +6,7 @@
   <title>Mikat — Gizlilik Politikası / Privacy Policy</title>
   <meta
     name="description"
-    content="Mikat (com.sarpion.mikat) Android ve iOS uygulamaları için Türkçe ve İngilizce gizlilik politikası. Verified privacy policy covering Firebase, Cloudflare Workers, location, third-party APIs, cloud backup, deletion, AdMob/UMP, KVKK and GDPR disclosures."
+    content="Mikat (com.sarpion.mikat) Android ve iOS uygulamaları için Türkçe ve İngilizce Gizlilik Politikası ve Aydınlatma Metni."
   />
   <link rel="canonical" href="https://exelitys.github.io/mikat-privacy/" />
   <meta name="color-scheme" content="light dark" />
@@ -23,13 +23,9 @@
       --warn-bg: #f9f3e4;
       --warn-border: rgba(145, 102, 22, 0.28);
       --warn-text: #6e4a0c;
-      --plan-bg: #eef2f7;
-      --plan-border: rgba(43, 76, 126, 0.24);
-      --plan-text: #274470;
       --shadow: 0 4px 20px rgba(27, 45, 36, 0.06);
       --radius: 16px;
     }
-
     @media (prefers-color-scheme: dark) {
       :root {
         --bg: #101917;
@@ -43,62 +39,31 @@
         --warn-bg: rgba(224, 204, 164, 0.1);
         --warn-border: rgba(224, 204, 164, 0.28);
         --warn-text: #ead5ad;
-        --plan-bg: rgba(181, 211, 244, 0.08);
-        --plan-border: rgba(181, 211, 244, 0.24);
-        --plan-text: #b9d4f2;
         --shadow: 0 6px 24px rgba(0, 0, 0, 0.28);
       }
     }
-
-    * {
-      box-sizing: border-box;
-    }
-
-    html {
-      scroll-behavior: smooth;
-    }
-
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
     body {
       margin: 0;
-      font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto,
-        "Noto Sans", Arial, sans-serif;
+      font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Noto Sans", Arial, sans-serif;
       background: var(--bg);
       color: var(--text);
       line-height: 1.65;
       font-size: 16px;
       -webkit-font-smoothing: antialiased;
     }
-
-    a {
-      color: var(--primary);
-      text-decoration: underline;
-      text-underline-offset: 3px;
-      word-break: break-word;
-    }
-
-    a:hover {
-      opacity: 0.86;
-    }
-
-    code {
-      font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
-      font-size: 0.88em;
-      background: var(--primary-soft);
-      padding: 0.12em 0.42em;
-      border-radius: 6px;
-    }
-
+    a { color: var(--primary); text-decoration: underline; text-underline-offset: 3px; word-break: break-word; }
+    a:hover { opacity: 0.85; }
     .topbar {
       position: sticky;
       top: 0;
       z-index: 20;
       background: var(--surface);
       border-bottom: 1px solid var(--border);
-      backdrop-filter: blur(8px);
     }
-
     .topbar-inner {
-      max-width: 920px;
+      max-width: 880px;
       margin: 0 auto;
       padding: 12px 18px;
       display: flex;
@@ -107,271 +72,100 @@
       gap: 12px;
       flex-wrap: wrap;
     }
-
-    .brand {
-      display: flex;
-      align-items: baseline;
-      gap: 10px;
-    }
-
-    .brand-title {
-      font-size: 1.08rem;
-      font-weight: 800;
-      letter-spacing: -0.02em;
-    }
-
-    .brand-sub {
-      font-size: 0.84rem;
-      color: var(--muted);
-    }
-
+    .brand { display: flex; align-items: baseline; gap: 10px; }
+    .brand-title { font-size: 1.08rem; font-weight: 800; letter-spacing: -0.02em; }
+    .brand-sub { font-size: 0.86rem; color: var(--muted); }
     .lang-switch {
       display: inline-flex;
-      background: var(--bg);
+      background: var(--surface-alt);
       border: 1px solid var(--border);
       border-radius: 999px;
       padding: 3px;
-      gap: 4px;
+      gap: 3px;
     }
-
     .lang-btn {
-      appearance: none;
       border: 0;
       background: transparent;
       color: var(--muted);
-      font: inherit;
-      font-size: 0.88rem;
-      font-weight: 600;
+      font-weight: 700;
+      font-size: 0.86rem;
       padding: 6px 14px;
       border-radius: 999px;
       cursor: pointer;
-      transition: background-color 0.15s ease, color 0.15s ease;
     }
-
-    .lang-btn[aria-pressed="true"] {
-      background: var(--primary);
-      color: #ffffff;
-    }
-
-    @media (prefers-color-scheme: dark) {
-      .lang-btn[aria-pressed="true"] {
-        color: #101917;
-      }
-    }
-
-    .container {
-      max-width: 920px;
-      margin: 0 auto;
-      padding: 24px 18px 64px;
-    }
-
-    .hero {
+    .lang-btn[aria-pressed="true"] { background: var(--primary); color: var(--bg); }
+    .container { max-width: 880px; margin: 0 auto; padding: 24px 18px 56px; }
+    .hero, .card {
       background: var(--surface);
       border: 1px solid var(--border);
       border-radius: var(--radius);
-      padding: 24px;
+      padding: 24px 22px;
       box-shadow: var(--shadow);
-      margin-bottom: 20px;
+      margin-bottom: 16px;
     }
-
-    .hero h1 {
-      margin: 0 0 8px;
-      font-size: clamp(1.45rem, 3vw, 1.95rem);
-      line-height: 1.25;
-      letter-spacing: -0.02em;
-    }
-
+    .hero h1 { margin: 0 0 10px; font-size: clamp(1.5rem, 3vw, 2rem); line-height: 1.25; }
+    .card h2 { margin: 0 0 10px; font-size: 1.18rem; line-height: 1.3; }
+    p { margin: 0 0 12px; }
+    p:last-child { margin-bottom: 0; }
+    ul { margin: 8px 0 0; padding-left: 20px; }
+    li { margin-bottom: 8px; }
+    li:last-child { margin-bottom: 0; }
     .meta-grid {
       display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(190px, 1fr));
+      grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
       gap: 10px;
-      margin-top: 16px;
-      padding-top: 16px;
-      border-top: 1px solid var(--border);
+      margin: 16px 0;
+    }
+    .meta-item {
+      background: var(--surface-alt);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 11px 13px;
       font-size: 0.9rem;
     }
-
-    .meta-item strong {
-      display: block;
-      font-size: 0.78rem;
-      text-transform: uppercase;
-      letter-spacing: 0.04em;
-      color: var(--muted);
-    }
-
+    .meta-item strong { display: block; font-size: 0.78rem; color: var(--muted); margin-bottom: 2px; }
     .callout {
-      border-radius: 12px;
-      padding: 14px 16px;
-      margin: 14px 0 0;
-      font-size: 0.93rem;
-      border: 1px solid var(--warn-border);
       background: var(--warn-bg);
+      border: 1px solid var(--warn-border);
       color: var(--warn-text);
-    }
-
-    .callout-planned {
-      border: 1px solid var(--plan-border);
-      background: var(--plan-bg);
-      color: var(--plan-text);
-    }
-
-    .toc {
-      background: var(--surface);
-      border: 1px solid var(--border);
-      border-radius: var(--radius);
-      padding: 16px 20px;
-      margin-bottom: 20px;
-    }
-
-    .toc-title {
-      margin: 0 0 8px;
-      font-size: 0.85rem;
-      text-transform: uppercase;
-      letter-spacing: 0.05em;
-      color: var(--muted);
-    }
-
-    .toc-links {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 8px 16px;
-      list-style: none;
-      margin: 0;
-      padding: 0;
-      font-size: 0.92rem;
-    }
-
-    .card {
-      background: var(--surface);
-      border: 1px solid var(--border);
-      border-radius: var(--radius);
-      padding: 22px 24px;
-      margin-bottom: 16px;
-      box-shadow: var(--shadow);
-    }
-
-    .card h2 {
-      margin: 0 0 12px;
-      font-size: 1.2rem;
-      line-height: 1.3;
-      letter-spacing: -0.01em;
-    }
-
-    .card h3 {
-      margin: 18px 0 8px;
-      font-size: 1.01rem;
-      color: var(--primary);
-    }
-
-    .card p {
-      margin: 0 0 10px;
-    }
-
-    .card p:last-child {
-      margin-bottom: 0;
-    }
-
-    .card ul {
-      margin: 8px 0 10px;
-      padding-left: 20px;
-    }
-
-    .card li {
-      margin-bottom: 6px;
-    }
-
-    .badge {
-      display: inline-block;
-      font-size: 0.74rem;
-      font-weight: 700;
-      letter-spacing: 0.03em;
-      text-transform: uppercase;
-      padding: 3px 9px;
-      border-radius: 999px;
-      margin-bottom: 10px;
-    }
-
-    .badge-active {
-      background: var(--primary-soft);
-      color: var(--primary);
-    }
-
-    .badge-planned {
-      background: var(--plan-bg);
-      color: var(--plan-text);
-      border: 1px solid var(--plan-border);
-    }
-
-    .table-wrap {
-      overflow-x: auto;
-      margin-top: 10px;
-      border: 1px solid var(--border);
       border-radius: 12px;
+      padding: 13px 15px;
+      font-size: 0.93rem;
+      margin-top: 12px;
     }
-
-    table {
-      width: 100%;
-      border-collapse: collapse;
-      font-size: 0.91rem;
-      min-width: 560px;
-    }
-
-    th,
-    td {
-      text-align: left;
-      vertical-align: top;
-      padding: 11px 13px;
-      border-bottom: 1px solid var(--border);
-    }
-
-    th {
+    .table-wrap { overflow-x: auto; margin-top: 10px; }
+    table { width: 100%; border-collapse: collapse; font-size: 0.92rem; }
+    th, td { text-align: left; padding: 10px 11px; border-bottom: 1px solid var(--border); vertical-align: top; }
+    th { background: var(--surface-alt); font-weight: 700; }
+    .toc {
       background: var(--surface-alt);
-      font-weight: 700;
-      font-size: 0.84rem;
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 16px 18px;
+      margin-bottom: 16px;
     }
-
-    tr:last-child td {
-      border-bottom: 0;
+    .toc-title { font-weight: 700; margin: 0 0 8px; font-size: 0.94rem; }
+    .toc-links {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 6px 16px;
+      list-style: none;
+      padding: 0;
+      margin: 0;
+      font-size: 0.9rem;
     }
-
     footer {
-      margin-top: 28px;
-      text-align: center;
-      font-size: 0.88rem;
+      max-width: 880px;
+      margin: 0 auto;
+      padding: 0 18px 36px;
       color: var(--muted);
+      font-size: 0.86rem;
+      text-align: center;
     }
-
-    .panel[hidden] {
-      display: none;
-    }
-
-    @media (max-width: 600px) {
-      .hero,
-      .card {
-        padding: 18px 16px;
-      }
-
-      .toc {
-        padding: 14px 16px;
-      }
-    }
-
+    [hidden] { display: none !important; }
     @media print {
-      .topbar,
-      .toc {
-        display: none;
-      }
-
-      body {
-        background: #ffffff;
-        color: #000000;
-      }
-
-      .card,
-      .hero {
-        box-shadow: none;
-        break-inside: avoid;
-      }
+      .topbar, .toc { display: none; }
+      .hero, .card { box-shadow: none; break-inside: avoid; }
     }
   </style>
 </head>
@@ -380,7 +174,7 @@
     <div class="topbar-inner">
       <div class="brand">
         <span class="brand-title">Mikat</span>
-        <span class="brand-sub">Sarpion · <code>com.sarpion.mikat</code></span>
+        <span class="brand-sub">Sarpion · Android &amp; iOS</span>
       </div>
       <div class="lang-switch" role="group" aria-label="Language selection / Dil seçimi">
         <button type="button" class="lang-btn" id="btn-tr" aria-pressed="true">Türkçe</button>
@@ -393,26 +187,23 @@
     <!-- ==================== TURKISH ==================== -->
     <section id="panel-tr" class="panel" lang="tr">
       <article class="hero">
-        <span class="badge badge-active">Doğrulanmış Sürüm: 0.9.12 (Android &amp; iOS)</span>
-        <h1>Mikat Gizlilik Politikası</h1>
+        <h1>Mikat Gizlilik Politikası ve Aydınlatma Metni</h1>
         <p>
-          Bu gizlilik politikası, <strong>Mikat</strong> Android ve iOS uygulamalarında (paket/bundle
-          kimliği: <code>com.sarpion.mikat</code>) yer alan veri işleme faaliyetlerini, isteğe bağlı
-          bulut ve hata raporlama özelliklerini, ödeme doğrulama altyapısını ve henüz canlıya
-          alınmamış bileşenleri şeffaf biçimde açıklar.
+          Bu metin, <strong>Mikat</strong> Android ve iOS uygulamalarında kişisel verilerinizin hangi
+          amaçlarla, hangi hukuki sebeplerle ve hangi kullanıcı tercihleriyle işlendiğini açıklar.
         </p>
 
         <div class="meta-grid">
           <div class="meta-item">
-            <strong>Veri Sorumlusu / Geliştirici</strong>
-            Mikat’ı Sarpion adıyla yayımlayan bireysel geliştirici
+            <strong>Veri Sorumlusu</strong>
+            Muhammed Emin Sarp (Sarpion)
           </div>
           <div class="meta-item">
-            <strong>Uygulama Kimliği</strong>
-            <code>com.sarpion.mikat</code> (v0.9.12)
+            <strong>Uygulama</strong>
+            Mikat (Android &amp; iOS · com.sarpion.mikat)
           </div>
           <div class="meta-item">
-            <strong>İletişim &amp; Başvuru E-postası</strong>
+            <strong>İletişim ve KVKK Başvuruları</strong>
             <a href="mailto:sarpiondev@gmail.com">sarpiondev@gmail.com</a>
           </div>
           <div class="meta-item">
@@ -422,484 +213,216 @@
         </div>
 
         <div class="callout">
-          <strong>Veri Sorumlusu Şeffaflık Notu:</strong> Mevcut beta derlemesinde yayıncı marka
-          <strong>Sarpion</strong> ve doğrudan iletişim adresi
-          <a href="mailto:sarpiondev@gmail.com">sarpiondev@gmail.com</a> olarak sunulmaktadır.
-          Bireysel geliştiricinin tam adı, tebligat adresi ve varsa AB/Birleşik Krallık
-          temsilcisi bilgileri mevcut derleme öncesi kesinleştirilmemiş olup ticari mağaza yayını
-          öncesinde bu sayfada tamamlanacaktır.
-        </div>
-
-        <div class="callout">
-          <strong>Özel Nitelikli Kişisel Veri Bilgilendirmesi:</strong> Mikat içerisindeki namaz
-          takibi, kaza kayıtları, zikir sayımları, oruç durumu, Kur’an okuma ilerlemesi gibi kayıtlar kişinin <strong>dini inancı ve ibadet pratiği</strong> hakkında
-          bilgi ortaya çıkarabilir (KVKK m. 6 / GDPR m. 9 kapsamında özel nitelikli kişisel veri).
-          Bu kayıtlar varsayılan olarak yalnızca cihazınızda tutulur; açık rızanız olmadan buluta
-          gönderilmez ve hiçbir zaman reklam hedeflemesi için kullanılmaz.
+          <strong>Özel Nitelikli Kişisel Veri Bilgilendirmesi:</strong> Namaz takibi, kaza kayıtları,
+          zikir sayımları, oruç durumu, ezber ve Kur’an okuma ilerlemesi kişinin <strong>dini inancı
+          ve ibadet pratiği</strong> hakkında bilgi ortaya çıkarabilir (KVKK m. 6 / GDPR m. 9). Bu
+          kayıtlar varsayılan olarak yalnızca cihazınızda saklanır; ayrı açık rızanız olmadan buluta
+          aktarılmaz ve hiçbir zaman reklam hedeflemesinde kullanılmaz.
         </div>
       </article>
 
       <nav class="toc" aria-label="İçindekiler">
         <p class="toc-title">İçindekiler</p>
         <ul class="toc-links">
-          <li><a href="#tr-controller">1. Veri Sorumlusu ve Hukuki Sebepler</a></li>
-          <li><a href="#tr-local">2. Yerel Kullanım ve İbadet Verileri</a></li>
-          <li><a href="#tr-firebase">3. Firebase Servisleri ve Bulut Yedekleme</a></li>
-          <li><a href="#tr-location">4. Konum İzinleri ve Hesaplama</a></li>
-          <li><a href="#tr-apis">5. Üçüncü Taraf API’ler</a></li>
-          <li><a href="#tr-ads">6. Reklamlar (AdMob) ve Rıza (UMP)</a></li>
-          <li><a href="#tr-planned">7. Planlanan (Henüz Aktif Olmayan) Özellikler</a></li>
-          <li><a href="#tr-deletion">8. Veri Dışa Aktarma, Silme ve Kullanıcı Hakları</a></li>
-          <li><a href="#tr-transfers">9. Yurt Dışına Aktarım ve Saklama</a></li>
-          <li><a href="#tr-contact">10. Çocukların Gizliliği ve İletişim</a></li>
+          <li><a href="#tr-local">1. Misafir ve Yerel Kullanım</a></li>
+          <li><a href="#tr-account">2. İsteğe Bağlı Hesap ve Bulut Yedekleme</a></li>
+          <li><a href="#tr-location">3. Konum ve Harici Hizmetler</a></li>
+          <li><a href="#tr-crash">4. Teknik Çökme Raporları ve Güvenlik</a></li>
+          <li><a href="#tr-ads">5. Reklamlar ve Satın Alımlar</a></li>
+          <li><a href="#tr-legal">6. Hukuki Sebepler ve Yurt Dışına Aktarım</a></li>
+          <li><a href="#tr-deletion">7. Saklama, Dışa Aktarma ve Hesap Silme</a></li>
+          <li><a href="#tr-rights">8. Haklarınız, Çocuklar ve İletişim</a></li>
         </ul>
       </nav>
 
-      <section id="tr-controller" class="card">
-        <span class="badge badge-active">KVKK &amp; GDPR Çerçevesi</span>
-        <h2>1. Veri Sorumlusu ve Hukuki İşleme Sebepleri</h2>
-        <p>
-          Mevcut sürümdeki kişisel veri işleme faaliyetleri için iletişim kanalı
-          <a href="mailto:sarpiondev@gmail.com">sarpiondev@gmail.com</a>’dur. Doğrulanmış işlemelere
-          karşılık gelen hukuki sebepler aşağıda ayrıştırılmıştır:
-        </p>
-        <div class="table-wrap">
-          <table>
-            <thead>
-              <tr>
-                <th>İşleme Faaliyeti</th>
-                <th>Veri Türü</th>
-                <th>Hukuki Sebep (KVKK / GDPR)</th>
-              </tr>
-            </thead>
-            <tbody>
-              <tr>
-                <td><strong>İsteğe bağlı bulut senkronizasyonu</strong></td>
-                <td>İbadet geçmişi (özel nitelikli dini veri) ve uygulama ayarları</td>
-                <td>
-                  <strong>Açık rıza</strong> (KVKK m. 6/3-a · GDPR m. 6(1)(a) ve m. 9(2)(a)) —
-                  varsayılan olarak kapalıdır, ayrı onay diyaloğu ile açılır.
-                </td>
-              </tr>
-              <tr>
-                <td><strong>Üyelik ve giriş (isteğe bağlı)</strong></td>
-                <td>E-posta, hesap kimliği (<code>uid</code>), görünen ad, giriş yöntemi</td>
-                <td>
-                  İsteğe bağlı kullanıcı hesabının kurulması ve yönetilmesi (KVKK m. 5/2-c · GDPR m.
-                  6(1)(b)).
-                </td>
-              </tr>
-              <tr>
-                <td><strong>Kullanıcının tetiklediği çevrimiçi özellikler</strong></td>
-                <td>Yuvarlanmış konum/şehir, meal/ses veya kur isteği</td>
-                <td>
-                  Kullanıcının talep ettiği özelliğin sunulması (KVKK m. 5/2-c · GDPR m. 6(1)(b));
-                  konum izni cihaz işletim sistemi üzerinden isteğe bağlı verilir.
-                </td>
-              </tr>
-              <tr>
-                <td><strong>İsteğe bağlı teknik hata raporlama (Crashlytics)</strong></td>
-                <td>Yığın izi, cihaz/uygulama teknik bilgileri, kurulum kimliği, IP adresi</td>
-                <td>
-                  Kullanıcının açık tercihi / rızası (KVKK m. 5/1 · GDPR m. 6(1)(a)) — varsayılan
-                  olarak kapalıdır.
-                </td>
-              </tr>
-              <tr>
-                <td><strong>Uygulama ve proxy güvenliği (App Check, hız limiti)</strong></td>
-                <td>Play Integrity/App Check doğrulaması, hız sınırlama için IP adresi</td>
-                <td>
-                  Hizmet güvenliği ve kötüye kullanımın önlenmesine yönelik meşru menfaat (KVKK m.
-                  5/2-f · GDPR m. 6(1)(f)).
-                </td>
-              </tr>
-              <tr>
-                <td><strong>Reklamlar ve UMP (test veya onay sonrası aktif olduğunda)</strong></td>
-                <td>IP adresi, reklam/cihaz tanımlayıcıları, teknik teşhis ve reklam etkileşimleri</td>
-                <td>
-                  AEA/Birleşik Krallık/İsviçre gibi bölgelerde Google UMP rızası (GDPR m. 6(1)(a)) ve
-                  dolandırıcılık önleme/güvenlik amaçlı meşru menfaat; kesin bölgesel hukuki
-                  yapılandırma canlı reklam aktivasyonu öncesinde doğrulanacaktır.
-                </td>
-              </tr>
-            </tbody>
-          </table>
-        </div>
-      </section>
-
       <section id="tr-local" class="card">
-        <span class="badge badge-active">Mevcut Aktif İşleme</span>
-        <h2>2. Hesap Açmadan Yerel Kullanım ve Cihaz İçi Veriler</h2>
+        <h2>1. Misafir ve Yerel Kullanım</h2>
         <p>
-          Mikat, çevrimdışı öncelikli çalışır. Hesap oluşturmadan misafir olarak tüm temel ibadet
-          özelliklerini (namaz vakitleri, kıble pusulası, gömülü Tanzil Arapça Kur’an metni,
-          dualar, zikirmatik, ibadet rehberleri ve yerel takip araçları) kullanabilirsiniz.
+          Mikat’ı hesap açmadan, <strong>misafir olarak</strong> ve çevrimdışı öncelikli biçimde
+          kullanabilirsiniz. Şehir seçiminiz, bildirim tercihleriniz, namaz, kaza, zikir, oruç, ezber
+          ve Kur’an kayıtlarınız varsayılan olarak yalnızca cihazınızda tutulur.
         </p>
-        <ul>
-          <li>
-            <strong>Cihazda saklanan veriler:</strong> Seçili şehir/konum etiketi, uygulama tema ve
-            dil tercihleri, bildirim ayarları, günlük namaz işaretlemeleri, kaza takibi, zikir
-            sayıları, oruç kayıtları, Kur’an okuma ilerlemesi, ayet yer imleri, favori dualar cihazınızdaki yerel depolamada (<code>SharedPreferences</code> ve uygulama
-            içi önbellek dosyaları) saklanır.
-          </li>
-          <li>
-            <strong>Oturum belirteçleri ve yedek koruması:</strong> Oturum belirteçleri Android
-            Keystore tabanlı AES-256-GCM şifreli yerel kasada tutulur. Android sistem düzeyinde
-            otomatik bulut/ADB uygulama yedeği (<code>android:allowBackup="false"</code>) ve
-            şifresiz ağ trafiği (<code>android:usesCleartextTraffic="false"</code>) kapalıdır.
-          </li>
-        </ul>
       </section>
 
-      <section id="tr-firebase" class="card">
-        <span class="badge badge-active">Mevcut Aktif İşleme (İsteğe Bağlı / Seçime Bağlı)</span>
-        <h2>3. Firebase Servisleri ve Bulut Yedekleme</h2>
-        <p>Uygulamada yalnızca aşağıdaki Google Firebase bileşenleri doğrulanmıştır:</p>
+      <section id="tr-account" class="card">
+        <h2>2. İsteğe Bağlı Hesap ve Bulut Yedekleme</h2>
         <ul>
           <li>
-            <strong>Firebase Authentication, Google ve Apple ile Giriş (İsteğe Bağlı):</strong>
-            Yalnızca isteğe bağlı üyelik oluşturduğunuzda veya giriş yaptığınızda e-posta adresiniz,
-            oluşturulan hesap kimliğiniz (<code>uid</code>), görünen adınız (varsa), giriş
-            yönteminiz (e-posta/şifre, Google veya iOS’ta Apple ile Giriş) ve e-posta doğrulama
-            durumunuz işlenir. Google veya Apple ile girişte kimlik doğrulama ilgili sağlayıcı
-            üzerinden yürütülür.
+            <strong>Hesap oluşturma:</strong> E-posta/şifre, Google ile Giriş veya Apple ile Giriş
+            (iOS) yöntemlerinden birini seçtiğinizde kimlik doğrulama için e-posta adresiniz, isteğe
+            bağlı görünen adınız, hesap kimliğiniz ve oturum bilgileriniz Google Firebase
+            Authentication üzerinden işlenir.
           </li>
           <li>
-            <strong>Cloud Firestore ile Bulut Yedekleme (Varsayılan Kapalı / Açık Rıza):</strong>
-            Bulut senkronizasyonu varsayılan olarak <strong>kapalıdır</strong>. Yalnızca giriş
-            yapmış bir kullanıcı <em>Ayarlar &gt; Hesap ve profil &gt; İsteğe bağlı bulut
-            senkronizasyonu</em> anahtarını açıp dini inanç verisi hassasiyetini ve yurt dışına
-            aktarımı açıklayan onay penceresini onayladığında veri eşitlenir. Veritabanı
-            <strong>Frankfurt, Almanya (<code>europe-west3</code>)</strong> bölgesindedir.
-            <ul>
-              <li>
-                <strong>Saklanan belgeler:</strong> <code>/users/{uid}</code> altında yalnızca
-                <code>displayName</code>, <code>updatedAt</code>, <code>cloudSyncOptIn</code> ve
-                <code>appVersion</code> alanları; <code>/users/{uid}/backups/latest</code> altında
-                ise <code>uid</code> ile ibadet kayıtları ve uygulama ayarlarını içeren sıkıştırılmış
-                (<code>MIKAT1:</code> gzip + base64url, en fazla 512 KB) yedek paketi saklanır.
-              </li>
-              <li>
-                <strong>Senkronizasyon kapatıldığında mevcut sunucu yedeğinin durumu:</strong>
-                <em>İsteğe bağlı bulut senkronizasyonu</em> anahtarı kapatıldığında uygulama yeni
-                yüklemeleri durdurur ve kullanıcıya mevcut <code>/users/{uid}/backups/latest</code>
-                yedeğini de hemen silme seçeneği sunar. Ayrıca hesap ekranındaki <em>Bulut yedeğini
-                sil</em> düğmesiyle hesabınızı silmeden yalnızca bulut yedeğinizi kaldırabilirsiniz.
-              </li>
-              <li>
-                <strong>Güvenlik ve şifreleme:</strong> Veriler aktarım sırasında HTTPS/TLS ve
-                sunucuda Google tarafından yönetilen depolama şifrelemesi ile korunur; istemci
-                tarafında sıfır-bilgi uçtan uca şifreleme (E2EE) uygulanmamaktadır. Firestore
-                güvenlik kuralları yalnızca ilgili hesabın kendi <code>uid</code> belgelerine
-                erişmesine izin verir.
-              </li>
-            </ul>
+            <strong>Bulut senkronizasyonu (varsayılan kapalı):</strong> İbadet kayıtlarınız ve
+            uygulama ayarlarınız yalnızca <em>Gizlilik tercihleri</em> veya <em>Hesap ve profil</em>
+            ekranından ayrı açık rıza vermeniz hâlinde hesabınıza özel olarak Google Cloud Firestore
+            (Frankfurt, Almanya) üzerinde yedeklenir.
           </li>
           <li>
-            <strong>Firebase Crashlytics (Varsayılan Kapalı / Kullanıcı Seçimine Bağlı):</strong>
-            Manifest düzeyinde (<code>firebase_crashlytics_collection_enabled="false"</code>) ve
-            ayarlarda varsayılan olarak <strong>kapalı</strong> başlar. Kullanıcı <em>Ayarlar &gt;
-            Anonim çökme raporları</em> seçeneğini açarsa hata yığın izi, cihaz/işletim sistemi
-            durumu ve sınırlı teknik anahtarlar (<code>app_version</code>, <code>env</code>,
-            <code>app_check_provider</code>) gönderilir. Uygulama
-            <code>setUserIdentifier</code> çağrısı yapmaz ve hata metinlerindeki e-posta, koordinat,
-            belirteç ve bazı ibadet/şehir anahtarlarını istemci tarafında maskeler; bununla birlikte
-            <strong>Crashlytics verilerinin tamamen anonim olduğu garanti edilmez</strong>. Firebase
-            Crashlytics SDK’sı takma adlı kurulum kimliği (Installation UUID), cihaz teknik
-            telemetrisi ve iletim sırasında IP adresi işleyebilir; yerel/yapılandırılmamış yığın
-            izlerinde maskelenemeyen teknik ayrıntılar bulunabilir. Anahtar kapatıldığında veri
-            toplama durdurulur ve gönderilmemiş yerel raporlar silinir.
-          </li>
-          <li>
-            <strong>Firebase App Check:</strong> API ve backend bütünlüğünü korumak amacıyla
-            Android Play Integrity (üretim) veya Debug (geliştirme) doğrulama belirteci üretir;
-            cihaz bütünlük sinyalleri ve ağ başlıkları Google tarafından işlenebilir.
-          </li>
-          <li>
-            <strong>Firebase Analytics Etkin Değildir:</strong> <code>firebase_analytics</code> SDK’sı
-            projede bulunmaz; manifest içinde <code>firebase_analytics_collection_deactivated="true"</code>
-            ve <code>google_analytics_adid_collection_enabled="false"</code> ile devre dışı bırakılmıştır.
+            <strong>Rızayı geri alma:</strong> Bulut senkronizasyonunu dilediğiniz zaman kapatabilir,
+            hesabınızı silmeden mevcut bulut yedeğinizi tek dokunuşla kaldırabilirsiniz.
           </li>
         </ul>
       </section>
 
       <section id="tr-location" class="card">
-        <span class="badge badge-active">Mevcut Aktif İşleme</span>
-        <h2>4. Konum İzinleri ve Konum Verisinin Kullanımı</h2>
+        <h2>3. Konum ve Harici Hizmetler</h2>
         <ul>
           <li>
-            <strong>Yalnızca ön plan izinleri:</strong> Uygulama yalnızca ön planda kullanım için
-            yaklaşık (<code>ACCESS_COARSE_LOCATION</code>) ve hassas (<code>ACCESS_FINE_LOCATION</code>)
-            konum izni isteyebilir. <strong>Arka plan konum izni (<code>ACCESS_BACKGROUND_LOCATION</code>)
-            bulunmaz ve istenmez.</strong> Konum izni vermeden manuel şehir seçimi ile tüm temel
-            işlevler kullanılabilir.
+            <strong>Konum izni:</strong> Yalnızca namaz vakitlerini, kıble açısını ve isteğe bağlı
+            hava durumunu hesaplamak için kullanılır. Konum izni vermeden şehir seçerek de uygulamayı
+            kullanabilirsiniz.
           </li>
           <li>
-            <strong>Kullanım amacı:</strong> Alınan veya seçilen koordinatlar yalnızca namaz
-            vakitlerinin, kıble açısının, yerel hava durumunun ve saat
-            diliminin (Türkiye dışı konumlarda Android Geocoder ve AlAdhan üzerinden) hesaplanması
-            için kullanılır. Konum bilgisi reklam hedeflemesi amacıyla paylaşılmaz.
+            <strong>Veri minimizasyonu:</strong> Harici vakit ve hava durumu sorgularında GPS
+            koordinatları hassasiyet azaltılarak yuvarlanır; kesin ev/sokak konumunuz gönderilmez.
+          </li>
+          <li>
+            <strong>Harici içerik sağlayıcıları:</strong> Namaz vakitleri (AlAdhan), isteğe bağlı
+            hava durumu (Cloudflare proxy üzerinden MET Norway), isteğe bağlı Kur’an meal/tefsir/ses
+            indirmeleri (AlQuran Cloud, QuranEnc, Islamic Network) ve zekât hesaplayıcı döviz kurları
+            (Frankfurter) için yalnızca ilgili özellik kullanıldığında istek gönderilir. Bu ağ
+            sağlayıcıları standart bağlantı gereği IP adresinizi işleyebilir.
           </li>
         </ul>
       </section>
 
-      <section id="tr-apis" class="card">
-        <span class="badge badge-active">Mevcut Aktif İşleme</span>
-        <h2>5. Üçüncü Taraf API’ler ve Dış Hizmetler</h2>
-        <p>
-          Aşağıdaki harici hizmetlere yalnızca ilgili özelliği kullandığınızda veya veri
-          güncellediğinizde istek gönderilir. Mikat bu isteklere hesap bilgilerinizi veya ibadet
-          geçmişinizi eklemez; ancak standart internet iletişimi gereği IP adresiniz ve teknik ağ
-          başlıkları ilgili sunucular tarafından işlenebilir.
-        </p>
+      <section id="tr-crash" class="card">
+        <h2>4. Teknik Çökme Raporları ve Uygulama Güvenliği</h2>
+        <ul>
+          <li>
+            <strong>Teknik çökme raporları (varsayılan kapalı):</strong> Yalnızca ayarlardan açıkça
+            etkinleştirmeniz hâlinde hata izleri, uygulama sürümü, cihaz modeli ve teknik kurulum
+            tanımlayıcısı Google Firebase Crashlytics’e iletilir. E-posta, konum ve ibadet içerikleri
+            raporlardan maskelenir.
+          </li>
+          <li>
+            <strong>Analitik yok:</strong> Mikat içinde kullanıcı davranış takibi yapan bir analitik
+            aracı etkin değildir.
+          </li>
+          <li>
+            <strong>Bütünlük koruması:</strong> Kötüye kullanımı önlemek amacıyla Firebase App Check
+            ve Cloudflare API hız sınırlandırması kullanılır.
+          </li>
+        </ul>
+      </section>
+
+      <section id="tr-ads" class="card">
+        <h2>5. Reklamlar ve Satın Alımlar</h2>
+        <ul>
+          <li>
+            <strong>Kişiselleştirilmemiş reklamlar:</strong> Reklamlar yalnızca ücretsiz kullanıcılarda,
+            ilgili yasal ve kullanıcı tercihlerinin sağlanması hâlinde Google AdMob ve Google UMP rıza
+            altyapısı aracılığıyla gösterilir. Yalnızca kişiselleştirilmemiş reklamlar talep edilir;
+            dini veriler reklam ağlarıyla paylaşılmaz. AEA/Birleşik Krallık/İsviçre kullanıcıları rıza
+            tercihlerini uygulama içindeki gizlilik seçeneklerinden her zaman değiştirebilir.
+          </li>
+          <li>
+            <strong>Reklamsız kullanım:</strong> Mikat Plus aboneliği veya Ömür Boyu Reklamsız hakkı
+            aktif olduğunda reklam gösterilmez ve reklam SDK’sı başlatılmaz.
+          </li>
+          <li>
+            <strong>Satın alma doğrulaması:</strong> Ödemeler doğrudan Google Play veya Apple App
+            Store üzerinden işlenir; kart bilgileriniz Mikat sunucularına ulaşmaz. Satın alma hakları
+            mağaza makbuzları üzerinden Sarpion Cloudflare API aracılığıyla doğrulanır.
+          </li>
+        </ul>
+      </section>
+
+      <section id="tr-legal" class="card">
+        <h2>6. Hukuki Sebepler ve Yurt Dışına Veri Aktarımı</h2>
         <div class="table-wrap">
           <table>
             <thead>
               <tr>
-                <th>Hizmet / Sağlayıcı</th>
-                <th>Kullanım Amacı</th>
-                <th>Gönderilen Veri ve Açıklama</th>
+                <th>İşleme Faaliyeti</th>
+                <th>Hukuki Sebep (KVKK / GDPR)</th>
               </tr>
             </thead>
             <tbody>
               <tr>
-                <td><strong>AlAdhan API</strong><br /><code>api.aladhan.com</code></td>
-                <td>Aylık namaz vakitleri ve Türkiye dışı saat dilimi doğrulama</td>
-                <td>
-                  Şehir/ülke veya 4 ondalığa yuvarlanmış koordinat ile hesaplama yöntemi parametreleri
-                  (ör. Diyanet hesaplama yöntemi <code>method=13</code> / <code>DIYANET</code> veya
-                  bölgesel yöntemler) gönderilir. Namaz vakitleri doğrudan Diyanet sunucularından
-                  değil, bu hesaplama yöntemini uygulayan AlAdhan API üzerinden alınır.
-                </td>
+                <td>Hesap oluşturma ve giriş</td>
+                <td>Sözleşmenin kurulması ve ifası (KVKK m. 5/2-c · GDPR m. 6/1-b)</td>
               </tr>
               <tr>
-                <td>
-                  <strong>Mikat Hava Durumu Proxy</strong><br />
-                  <code>mikat-weather.muhammedeminsarp.workers.dev</code><br />
-                  → <strong>MET Norway</strong> (<code>api.met.no</code>)
-                </td>
-                <td>Ana ekran, widget ve Atmosfer hava durumu</td>
-                <td>
-                  4 ondalığa yuvarlanmış koordinatlar Cloudflare Workers ücretsiz katman proxy’sine
-                  gider; proxy gelen istemci kimlik/çerez başlıklarını temizler, hız limiti için
-                  IP adresini bellekte geçici olarak tutar, koordinatları 2 ondalığa yuvarlayarak MET
-                  Norway Locationforecast 2.0 servisinden önbellekli veri alır (CC BY 4.0 atfı
-                  korunur).
-                </td>
+                <td>İsteğe bağlı bulut ibadet yedeği</td>
+                <td>Ayrı açık rıza — varsayılan kapalı (KVKK m. 6/3-a · GDPR m. 6/1-a, m. 9/2-a)</td>
               </tr>
               <tr>
-                <td><strong>Mikat API Worker (Cloudflare Workers)</strong><br /><code>mikat-api.muhammedeminsarp.workers.dev</code></td>
-                <td>Satın alma doğrulama (Google Play / Apple StoreKit), hak senkronizasyonu ve hesap silme</td>
-                <td>
-                  Firebase ID belirteci, mağaza satın alma belirteci/JWS kaydı ve hız sınırlama ile
-                  sunucu gözlemlenebilirliği (observability) kapsamında teknik ağ/IP bilgileri
-                  işlenir.
-                </td>
+                <td>Satın alma ve abonelik doğrulama</td>
+                <td>Sözleşmenin ifası ve hukuki yükümlülük (KVKK m. 5/2-c, ç · GDPR m. 6/1-b, c)</td>
               </tr>
               <tr>
-                <td>
-                  <strong>AlQuran Cloud</strong> (<code>api.alquran.cloud</code>),<br />
-                  <strong>QuranEnc</strong> (<code>quranenc.com</code>),<br />
-                  <strong>Islamic Network CDN</strong> (<code>cdn.islamic.network</code>)
-                </td>
-                <td>İsteğe bağlı meal, tefsir ve sesli tilavet indirme</td>
-                <td>
-                  114 surenin tamamının Arapça metni (Tanzil Uthmani) uygulamaya çevrimdışı gömülüdür.
-                  İndirilebilir ek mealler, tefsirler ve sesli tilavetler için yalnızca seçilen
-                  sure/ayet/okuyucu isteği gönderilir.
-                </td>
+                <td>Teknik çökme raporları ve reklamlar</td>
+                <td>Ayrı kullanıcı tercihi / açık rıza — varsayılan kapalı (KVKK m. 5/1 · GDPR m. 6/1-a)</td>
               </tr>
               <tr>
-                <td><strong>Frankfurter API</strong><br /><code>api.frankfurter.app</code></td>
-                <td>Zekât hesaplayıcıda isteğe bağlı döviz kuru güncellemesi</td>
-                <td>
-                  Yalnızca kaynak ve hedef para birimi kodları gönderilir (ECB referans verisi);
-                  çevrimdışı manuel kur girişi de desteklenir.
-                </td>
+                <td>Güvenlik ve suistimal önleme</td>
+                <td>Meşru menfaat (KVKK m. 5/2-f · GDPR m. 6/1-f)</td>
               </tr>
             </tbody>
           </table>
         </div>
-      </section>
-
-      <section id="tr-ads" class="card">
-        <span class="badge badge-planned">SDK Entegre · Gerçek Reklamlar Onay Bekliyor</span>
-        <h2>6. Reklamlar (Google AdMob) ve Rıza Yönetimi (Google UMP)</h2>
-        <ul>
-          <li>
-            <strong>Mevcut durum ayrımı:</strong> Uygulamada Google Mobile Ads
-            (<code>play-services-ads:25.5.0</code>) ve Google UMP
-            (<code>user-messaging-platform:4.0.0</code>) SDK’ları entegredir; manifest içinde
-            <code>DELAY_APP_MEASUREMENT_INIT="true"</code> ayarlıdır. Güncel sürümde gerçek ticari
-            reklam gösterimi varsayılan olarak <strong>kapalıdır</strong>
-            (<code>MIKAT_LIVE_ADS_APPROVED=false</code>). AdMob hesabı ve uygulama incelemesi
-            onaylanıp geliştirici tarafından açıkça etkinleştirilene kadar reklam modülü açık test
-            derlemelerinde yalnızca Google resmî test reklam birimleri kullanılır; reklamsız beta
-            derlemelerinde (<code>ad_provider=none</code>) SDK hiç başlatılmaz.
-          </li>
-          <li>
-            <strong>AdMob ve UMP kapsamında işlenebilecek veriler:</strong> Reklam modülü etkin olan
-            derlemelerde (test reklamları veya onay sonrası canlı reklamlar sırasında) Google Mobile
-            Ads ve UMP SDK’ları aşağıdaki verileri Google’a iletebilir ve işleyebilir:
-            <ul>
-              <li><strong>IP adresi:</strong> Ağ yönlendirmesi, kaba bölgesel konum (UMP rıza bölgesinin tespiti dâhil) ve geçersiz trafik/sahtecilik önleme.</li>
-              <li><strong>Reklam kimliği ve cihaz tanımlayıcıları:</strong> Android Reklam Kimliği (AAID), App Set ID, cihaz modeli, işletim sistemi sürümü ve ekran boyutları gibi teknik cihaz/uygulama tanımlayıcıları.</li>
-              <li><strong>Teknik teşhis ve performans verileri:</strong> Reklam SDK’sı çökme, yüklenme süresi ve hata kayıtları.</li>
-              <li><strong>Reklam etkileşim verileri:</strong> Reklam gösterimleri, tıklamalar, sıklık sınırlama kayıtları, toplu raporlama ve dolandırıcılık tespiti sinyalleri.</li>
-            </ul>
-          </li>
-          <li>
-            <strong>Kişiselleştirilmemiş reklamlar (<code>npa=1</code>) hakkında önemli uyarı:</strong>
-            Mikat tüm AdMob reklam isteklerinde yalnızca <strong>kişiselleştirilmemiş reklam
-            (<code>npa=1</code>)</strong> ve <code>MAX_AD_CONTENT_RATING_G</code> ister.
-            <strong>Ancak kişiselleştirilmemiş reklamlar, hiç veri toplanmadığı veya işlenmediği
-            anlamına gelmez:</strong> <code>npa=1</code> yalnızca reklam hedeflemesi için kullanıcı
-            profili/ilgi alanı çıkarımını devre dışı bırakır; Google bağlamsal reklam sunumu, sıklık
-            sınırlama, toplu ölçümleme ve sahtecilik önleme için IP adresi, reklam/cihaz
-            tanımlayıcıları, teşhis ve etkileşim verilerini işlemeye devam edebilir.
-          </li>
-          <li>
-            <strong>Dini hassasiyet, kutsal ekranlar ve Plus koruması:</strong>
-            <ul>
-              <li>
-                Dini inanç ve ibadet kayıtları hiçbir zaman reklam hedeflemesinde kullanılmaz ve
-                reklam ağıyla paylaşılmaz.
-              </li>
-              <li>
-                Reklam alanları yalnızca ibadet dışı yüzeylerle (alt sabit banner / ayarlar bannerı
-                ve doğal ekran geçişlerinde sınırlı <strong>interstitial</strong> — günlük tavan ve
-                bekleme süreli) sınırlıdır; ödüllü (rewarded) ve açılış (app open) reklamı yoktur.
-              </li>
-              <li>
-                Kur’an okuma, kıble, zikirmatik, dualar, ezber, namaz rehberleri ve ezan/tilavet
-                oynatımı sırasında reklam gösterilmez.
-              </li>
-              <li>
-                Mikat Plus / Reklamsız kullanıcılarda SDK başlatılmaz ve reklam isteği yapılmaz.
-              </li>
-            </ul>
-          </li>
-          <li>
-            <strong>Google UMP rıza yönetimi:</strong> Ücretsiz kullanıcılar için reklamlar
-            etkinleştirildiğinde reklam görünümü bağlanmadan önce UMP üzerinden rıza sorgulanır.
-            İlgili bölgelerdeki kullanıcılar <em>Ayarlar &gt; Reklam ve gizlilik tercihleri</em>
-            üzerinden rıza tercihlerini yeniden açabilir. Google’ın iş ortağı sitelerinden ve
-            uygulamalarından gelen verileri nasıl kullandığını inceleyin:
-            <a href="https://policies.google.com/technologies/partner-sites" rel="noopener noreferrer">https://policies.google.com/technologies/partner-sites</a>.
-          </li>
-        </ul>
-      </section>
-
-      <section id="tr-planned" class="card">
-        <span class="badge badge-planned">Henüz Aktif Olmayan / Planlanan İşlemler</span>
-        <h2>7. Ticari Yayın Öncesi Planlanan Faaliyetler</h2>
-        <p>
-          İstemci köprüleri kod tabanında yer alsa da aşağıdaki işlemler mevcut dağıtımda
-          <strong>henüz aktif değildir</strong>:
+        <p style="margin-top: 12px;">
+          <strong>Yurt dışına aktarım:</strong> Cloud Firestore veritabanı Frankfurt (Almanya)
+          bölgesinde barındırılır. Bununla birlikte Google (Firebase, AdMob/UMP), Apple (App Store,
+          Apple ile Giriş), Cloudflare ve Bölüm 3’teki harici sağlayıcılar verileri Türkiye veya AEA
+          dışındaki küresel sunucularda işleyebilir. Küresel bulut sağlayıcılarıyla yürütülen KVKK
+          m. 9 kapsamındaki standart sözleşme ve aktarım güvencesi süreçleri devam etmektedir; ilgili
+          isteğe bağlı bulut, çökme raporu, reklam ve harici servisler gerekli aktarım güvenceleri ve
+          kullanıcı tercihleri sağlanmadan varsayılan olarak kapalı tutulur.
         </p>
-        <div class="callout callout-planned">
-          <ul>
-            <li>
-              <strong>Canlı AdMob Ticari Reklamları:</strong> Hesap ve uygulama onayı sonrasında
-              açık yayın kararı ile etkinleştirilecektir.
-            </li>
-            <li>
-              <strong>Google Play Faturalandırma ve Apple StoreKit (Mikat Plus &amp; Ömür Boyu Reklamsız):</strong>
-              Android’de <code>billing-ktx:9.1.0</code>, iOS’ta StoreKit ve sunucu tarafında
-              Cloudflare Workers (<code>mikat-api.muhammedeminsarp.workers.dev</code>) makbuz
-              doğrulama altyapısı aktiftir; canlı ticari satış mağaza onayı sonrasında açılır.
-            </li>
-            <li>
-              <strong>Uzaktan Yapılandırma / Yönetici Doğrulama Uç Noktaları:</strong> Üretim
-              uzaktan yapılandırma ve yönetici doğrulama HTTP uç noktaları mevcut derlemede etkin
-              değildir; uygulama yerel varsayılan ayarlarla çalışır.
-            </li>
-          </ul>
-        </div>
       </section>
 
       <section id="tr-deletion" class="card">
-        <span class="badge badge-active">Kullanıcı Hakları ve Kontroller</span>
-        <h2>8. Veri Dışa Aktarma, Hesap Silme ve KVKK / GDPR Hakları</h2>
+        <h2>7. Saklama Süreleri, Dışa Aktarma ve Hesap Silme</h2>
         <ul>
           <li>
-            <strong>JSON Dışa Aktarma:</strong> <em>Ayarlar &gt; Hesap ve profil &gt; Verileri dışa
-            aktar</em> üzerinden tüm yerel kayıtlarınızı JSON biçiminde dışa aktarabilirsiniz.
+            <strong>Veri dışa aktarma:</strong> <em>Ayarlar &gt; Hesap ve profil &gt; Verileri dışa
+            aktar</em> üzerinden yerel kayıtlarınızı JSON biçiminde indirebilirsiniz.
           </li>
           <li>
-            <strong>Uygulama İçi Kalıcı Hesap ve Bulut Verisi Silme:</strong> <em>Ayarlar &gt; Hesap
-            ve profil &gt; Hesabı ve verileri sil</em> seçeneği sunucu uç noktası
-            (<code>/v1/account/delete</code>) aracılığıyla Cloud Firestore’daki profil, yedek ve hak
-            belgelerini, ardından Firebase Authentication hesabını kalıcı olarak siler (Apple ile
-            girişte token iptali denenir; başarısızsa manuel yönlendirme gösterilir). Sahtecilik
-            önleme ve aynı mağaza hesabıyla satın alma kurtarma amacıyla
-            <code>billingTokens</code> kaydı kişisel verilerden arındırılarak yalnızca tek yönlü
-            özet anahtar ve <code>accountDeleted: true</code> bayrağıyla tutulur;
-            <code>accountDeletions</code> silme makbuzu ise 24 saat sonra zamanlanmış görevle
-            otomatik silinir. Cihazdaki yerel kayıtların (namaz, kaza, zikir, oruç, ezber, takvim hatırlatmaları ve konum) temizlenmesi ayrı onay kutusuyla sunulur.
+            <strong>Kalıcı hesap silme:</strong> <em>Ayarlar &gt; Hesap ve profil &gt; Hesabı ve
+            verileri sil</em> üzerinden veya
+            <a href="https://sarpion.muhammedeminsarp.workers.dev/delete-account/">web hesap silme
+            sayfası</a> aracılığıyla hesabınızı kalıcı olarak silebilirsiniz. İşlem; kimlik hesabınızı,
+            profilinizi, bulut yedeklerinizi ve hak kayıtlarınızı kalıcı olarak siler. İsterseniz aynı
+            ekrandan cihazdaki yerel ibadet ve konum kayıtlarını da temizleyebilirsiniz.
           </li>
           <li>
-            <strong>Bulut Yedeğini Hesabı Silmeden Kaldırma:</strong> <em>Ayarlar &gt; Hesap ve
-            profil</em> ekranında senkronizasyonu kapatırken mevcut bulut yedeğini silmeyi
-            seçebilir veya doğrudan <em>Bulut yedeğini sil</em> düğmesini kullanabilirsiniz.
+            <strong>Silme sonrası sınırlı teknik kayıtlar:</strong> Sahteciliği önlemek ve aynı mağaza
+            hesabıyla satın alma kurtarmasını mümkün kılmak için kişisel verilerden tamamen
+            arındırılmış tek yönlü bir satın alma bütünlük anahtarı tutulur. Silme işleminin ağ
+            hatalarına karşı güvenli tamamlanması için tutulan geçici silme kaydı ise en geç
+            <strong>24 saat içinde</strong> otomatik olarak silinir.
           </li>
           <li>
-            <strong>KVKK m. 11 ve GDPR m. 15–22 Kapsamındaki Haklarınız:</strong> İlgili mevzuatın
-            uygulandığı ölçüde verilerinizin işlenip işlenmediğini öğrenme, bilgi ve erişim talep
-            etme, düzeltme, silme/yok etme isteme, işlemeyi kısıtlama, taşınabilirlik (JSON dışa
-            aktarma), itiraz etme ve verdiğiniz açık rızayı (bulut senkronizasyonu, isteğe bağlı
-            hata raporlama, reklam rızası) dilediğiniz zaman geri çekme haklarına sahipsiniz. Ayrıca
-            ikamet ettiğiniz veya bulunduğunuz yerdeki yetkili veri koruma otoritesine (Türkiye’de
-            Kişisel Verileri Koruma Kurumu’na — KVKK; AEA/Birleşik Krallık’ta ilgili ulusal
-            denetim makamına) şikâyette bulunabilirsiniz. Başvurularınız için:
-            <a href="mailto:sarpiondev@gmail.com">sarpiondev@gmail.com</a>.
+            <strong>Saklama süreleri:</strong> Yerel veriler siz silene veya uygulamayı kaldırana kadar
+            cihazda kalır. Bulut yedekleri siz kaldırana veya hesabınızı silene kadar saklanır. Açık
+            olması hâlinde çökme raporları ve sunucu güvenlik günlükleri ilgili sağlayıcının standart
+            kısa saklama pencerelerine tabidir.
           </li>
         </ul>
       </section>
 
-      <section id="tr-transfers" class="card">
-        <span class="badge badge-active">Uluslararası Aktarım &amp; Saklama</span>
-        <h2>9. Yurt Dışına Veri Aktarımı ve Saklama Süreleri</h2>
-        <ul>
-          <li>
-            <strong>Aktarım kapsamı:</strong> Cloud Firestore veritabanı Frankfurt, Almanya
-            (<code>europe-west3</code>) bölgesinde barındırılır; ancak Firebase Authentication,
-            isteğe bağlı Crashlytics, App Check, Google ile Giriş, AdMob/UMP (etkin olduğunda),
-            Cloudflare Workers proxy ve Bölüm 5’teki harici API’ler Türkiye dışındaki veya küresel
-            sunucularda veri işleyebilir.
-          </li>
-          <li>
-            <strong>Yurt dışına aktarım hukuki dayanakları (mevcut beta durumu):</strong> Ticari
-            yayın öncesi mevcut beta aşamasında, KVKK m. 9 (2024 değişikliği) uyarınca KVK Kurumu’na
-            bildirilmiş Standart Sözleşmeler veya GDPR Bölüm V kapsamında kesinleştirilmiş ticari
-            aktarım sözleşmesi/etki değerlendirmesi (DPA/SCC/TIA) kayıtları henüz tamamlanmamış ve bu
-            politikada doğrulanmış hukuki güvence olarak ileri sürülmemektedir. Google ve Cloudflare için KVKK aktarım talepleri yanıt bekliyor. Bulut tabanlı
-            özellikler (üyelik, bulut yedekleme, isteğe bağlı hata raporlama) tamamen isteğe
-            bağlıdır; kesin ticari aktarım güvenceleri ticari yayın öncesinde tamamlanıp bu metinde
-            yayınlanacaktır.
-          </li>
-          <li>
-            <strong>Saklama süreleri:</strong> Yerel veriler siz silene veya uygulamayı kaldırana
-            kadar cihazda tutulur. Cloud Firestore yedekleri siz silene veya hesabınızı kapatana
-            kadar saklanır. Hesap silme sonrası <code>accountDeletions</code> makbuzu 24 saat içinde
-            otomatik silinir; anonimleştirilmiş <code>billingTokens</code> anahtarı yalnızca satın
-            alma bütünlüğü/kurtarma için tutulur. Crashlytics açık ise raporlar Google Firebase’in
-            varsayılan saklama penceresine (90 gün), Cloudflare Workers gözlemlenebilirlik kayıtları
-            ise Cloudflare’ın ücretsiz katman günlük saklama penceresine tabidir.
-          </li>
-        </ul>
-      </section>
-
-      <section id="tr-contact" class="card">
-        <h2>10. Çocukların Gizliliği, Güncellemeler ve İletişim</h2>
+      <section id="tr-rights" class="card">
+        <h2>8. Haklarınız, Çocukların Gizliliği ve İletişim</h2>
         <p>
-          Mikat, 13 yaşın (veya ilgili ülkedeki geçerli rıza yaşının) altındaki çocuklara yönelik
-          değildir ve bilerek çocuklardan kişisel veri toplamaz. Böyle bir durumdan haberdar
-          olursanız lütfen bizimle iletişime geçin.
+          KVKK m. 11 ve GDPR m. 15–22 uyarınca; verilerinizin işlenip işlenmediğini öğrenme, erişim,
+          düzeltme, silme, işlemeyi kısıtlama, veri taşınabilirliği, itiraz etme ve verdiğiniz açık
+          rızayı dilediğiniz zaman geri alma haklarına sahipsiniz. Ayrıca yetkili veri koruma
+          otoritesine (Türkiye’de KVK Kurumu’na, AEA/Birleşik Krallık’ta ilgili denetim makamına)
+          başvurabilirsiniz.
         </p>
         <p>
-          Bu politika güncellendiğinde değişiklikler yeni güncelleme tarihiyle bu sayfada
-          yayınlanır. İletişim: <a href="mailto:sarpiondev@gmail.com">sarpiondev@gmail.com</a>.
+          Mikat, 13 yaşın (veya ülkenizdeki geçerli dijital rıza yaşının) altındaki çocuklara yönelik
+          değildir ve bilerek çocuklardan kişisel veri toplamaz.
+        </p>
+        <p>
+          Tüm gizlilik talepleri ve sorularınız için veri sorumlusu <strong>Muhammed Emin Sarp
+          (Sarpion)</strong> ile <a href="mailto:sarpiondev@gmail.com">sarpiondev@gmail.com</a>
+          üzerinden iletişime geçebilirsiniz.
         </p>
       </section>
     </section>
@@ -907,23 +430,20 @@
     <!-- ==================== ENGLISH ==================== -->
     <section id="panel-en" class="panel" lang="en" hidden>
       <article class="hero">
-        <span class="badge badge-active">Verified Version: 0.9.12 (Android &amp; iOS)</span>
         <h1>Mikat Privacy Policy</h1>
         <p>
-          This privacy policy transparently describes the data processing activities in the
-          <strong>Mikat</strong> Android and iOS apps (package/bundle ID:
-          <code>com.sarpion.mikat</code>), optional cloud and diagnostic features, receipt
-          verification backend, and features pending commercial activation.
+          This Privacy Policy explains how <strong>Mikat</strong> (Android &amp; iOS) handles personal
+          data, your privacy choices, and how you can export or delete your data.
         </p>
 
         <div class="meta-grid">
           <div class="meta-item">
-            <strong>Data Controller / Developer</strong>
-            The individual developer who publishes Mikat under the name Sarpion
+            <strong>Data Controller</strong>
+            Muhammed Emin Sarp (Sarpion)
           </div>
           <div class="meta-item">
-            <strong>Package / Bundle ID</strong>
-            <code>com.sarpion.mikat</code> (v0.9.12)
+            <strong>Application</strong>
+            Mikat (Android &amp; iOS · com.sarpion.mikat)
           </div>
           <div class="meta-item">
             <strong>Contact &amp; Privacy Requests</strong>
@@ -936,485 +456,218 @@
         </div>
 
         <div class="callout">
-          <strong>Data Controller Transparency Note:</strong> In the current pre-commercial beta,
-          the publisher brand is <strong>Sarpion</strong> and the direct contact address is
-          <a href="mailto:sarpiondev@gmail.com">sarpiondev@gmail.com</a>. Formal statutory
-          controller details (the individual developer’s full name, postal address, and EU/UK
-          representative where required) are not finalized in this beta release and will be published
-          here prior to commercial launch.
-        </div>
-
-        <div class="callout">
-          <strong>Special-Category Religious Data Notice:</strong> Records inside Mikat—such as
-          prayer tracking, missed-prayer (qada) logs, dhikr counts, fasting history, Quran reading
-          progress and bookmarks—can reveal information about your
-          <strong>religious beliefs and practices</strong> (special-category data under KVKK Art. 6
-          and GDPR Art. 9). These records stay strictly on your device by default, are never
-          uploaded without your explicit opt-in, and are never used for ad targeting.
+          <strong>Sensitive Personal Data Notice:</strong> Prayer tracking, missed prayers (qada),
+          dhikr counts, fasting records, memorization, and Quran progress may reveal information about
+          your <strong>religious beliefs</strong> (GDPR Art. 9 / Turkish KVKK Art. 6). These records
+          stay on your device by default, are never synced to the cloud without your separate explicit
+          consent, and are never used for ad targeting.
         </div>
       </article>
 
       <nav class="toc" aria-label="Table of contents">
         <p class="toc-title">Contents</p>
         <ul class="toc-links">
-          <li><a href="#en-controller">1. Controller &amp; Legal Bases</a></li>
-          <li><a href="#en-local">2. Local-First Use &amp; On-Device Data</a></li>
-          <li><a href="#en-firebase">3. Firebase Services &amp; Cloud Backup</a></li>
-          <li><a href="#en-location">4. Location Permissions &amp; Usage</a></li>
-          <li><a href="#en-apis">5. Third-Party APIs</a></li>
-          <li><a href="#en-ads">6. Advertising (AdMob) &amp; Consent (UMP)</a></li>
-          <li><a href="#en-planned">7. Planned (Not Yet Active) Processing</a></li>
-          <li><a href="#en-deletion">8. Export, Deletion &amp; User Rights</a></li>
-          <li><a href="#en-transfers">9. International Transfers &amp; Retention</a></li>
-          <li><a href="#en-contact">10. Children’s Privacy &amp; Contact</a></li>
+          <li><a href="#en-local">1. Guest &amp; Local-First Use</a></li>
+          <li><a href="#en-account">2. Optional Account &amp; Cloud Backup</a></li>
+          <li><a href="#en-location">3. Location &amp; External Services</a></li>
+          <li><a href="#en-crash">4. Crash Reports &amp; App Security</a></li>
+          <li><a href="#en-ads">5. Ads &amp; In-App Purchases</a></li>
+          <li><a href="#en-legal">6. Legal Bases &amp; International Transfers</a></li>
+          <li><a href="#en-deletion">7. Retention, Export &amp; Account Deletion</a></li>
+          <li><a href="#en-rights">8. Your Rights, Children &amp; Contact</a></li>
         </ul>
       </nav>
 
-      <section id="en-controller" class="card">
-        <span class="badge badge-active">KVKK &amp; GDPR Framework</span>
-        <h2>1. Data Controller &amp; Legal Bases for Processing</h2>
-        <p>
-          For privacy requests and data subject inquiries in the current release, please contact
-          <a href="mailto:sarpiondev@gmail.com">sarpiondev@gmail.com</a>. Legal bases corresponding
-          to verified processing activities are detailed below:
-        </p>
-        <div class="table-wrap">
-          <table>
-            <thead>
-              <tr>
-                <th>Processing Activity</th>
-                <th>Data Involved</th>
-                <th>Legal Basis (KVKK / GDPR)</th>
-              </tr>
-            </thead>
-            <tbody>
-              <tr>
-                <td><strong>Optional cloud synchronization</strong></td>
-                <td>Worship history (special-category religious data) &amp; app settings</td>
-                <td>
-                  <strong>Explicit consent</strong> (KVKK Art. 6/3-a · GDPR Art. 6(1)(a) &amp; Art.
-                  9(2)(a)) — disabled by default and gated by an explicit confirmation dialog.
-                </td>
-              </tr>
-              <tr>
-                <td><strong>Optional account authentication</strong></td>
-                <td>Email address, account ID (<code>uid</code>), display name, sign-in method</td>
-                <td>
-                  Performance of the requested account service (KVKK Art. 5/2-c · GDPR Art.
-                  6(1)(b)).
-                </td>
-              </tr>
-              <tr>
-                <td><strong>User-requested online features</strong></td>
-                <td>Rounded coordinates/city, Quran download choice, or currency code</td>
-                <td>
-                  Delivery of the feature requested by the user (KVKK Art. 5/2-c · GDPR Art.
-                  6(1)(b)); OS location permission is optional.
-                </td>
-              </tr>
-              <tr>
-                <td><strong>Optional technical crash reports (Crashlytics)</strong></td>
-                <td>Stack traces, device/app technical metadata, installation UUID, IP address</td>
-                <td>
-                  User opt-in / explicit consent (KVKK Art. 5/1 · GDPR Art. 6(1)(a)) — disabled by
-                  default.
-                </td>
-              </tr>
-              <tr>
-                <td><strong>Security &amp; abuse protection (App Check, proxy rate limiting)</strong></td>
-                <td>Play Integrity/App Check attestation, IP address for rate limiting</td>
-                <td>
-                  Legitimate interest in securing APIs and preventing abuse (KVKK Art. 5/2-f · GDPR
-                  Art. 6(1)(f)).
-                </td>
-              </tr>
-              <tr>
-                <td><strong>Advertising &amp; UMP (when active in test or post-approval builds)</strong></td>
-                <td>IP address, advertising/device identifiers, diagnostics &amp; ad interactions</td>
-                <td>
-                  Consent via Google UMP where required (e.g., EEA/UK/Switzerland, GDPR Art.
-                  6(1)(a)) and legitimate interest in fraud/invalid-traffic prevention; final
-                  regional legal setup will be verified prior to enabling live commercial ads.
-                </td>
-              </tr>
-            </tbody>
-          </table>
-        </div>
-      </section>
-
       <section id="en-local" class="card">
-        <span class="badge badge-active">Currently Active Processing</span>
-        <h2>2. Offline-First Guest Use &amp; On-Device Data</h2>
+        <h2>1. Guest &amp; Local-First Use</h2>
         <p>
-          Mikat is designed to work offline without requiring an account. You can use core
-          features—prayer times, Qibla compass, bundled Tanzil Arabic Quran text, duas, dhikr
-          counter, worship guides, and personal tracking tools—completely as a local guest.
+          You can use Mikat <strong>as a guest</strong> and offline-first without creating an account.
+          Your city, notification settings, prayer logs, qada, dhikr, fasting, memorization, and Quran
+          progress are stored locally on your device by default.
         </p>
-        <ul>
-          <li>
-            <strong>Stored on your device:</strong> Selected city/location label, theme and language
-            preferences, reminder preferences, daily prayer checkmarks, qada logs, dhikr counts,
-            fasting logs, Quran reading progress, verse bookmarks and favorite duas are stored locally in Android app storage (<code>SharedPreferences</code> and
-            local cache files).
-          </li>
-          <li>
-            <strong>Local safeguards:</strong> Session tokens are stored in an Android Keystore
-            AES-256-GCM encrypted vault. Android automatic OS cloud/ADB backup
-            (<code>android:allowBackup="false"</code>) and unencrypted cleartext network traffic
-            (<code>android:usesCleartextTraffic="false"</code>) are disabled.
-          </li>
-        </ul>
       </section>
 
-      <section id="en-firebase" class="card">
-        <span class="badge badge-active">Currently Active (Optional / Opt-In)</span>
-        <h2>3. Verified Firebase Services &amp; Cloud Backup</h2>
-        <p>Only the following Google Firebase components are present in the codebase:</p>
+      <section id="en-account" class="card">
+        <h2>2. Optional Account &amp; Cloud Backup</h2>
         <ul>
           <li>
-            <strong>Firebase Authentication, Google &amp; Apple Sign-In (Optional):</strong> Only if
-            you choose to register or sign in, Firebase Authentication processes your email address,
-            account identifier (<code>uid</code>), optional display name, sign-in method (Email,
-            Google, or Sign in with Apple on iOS), and email verification status.
+            <strong>Account creation:</strong> If you choose to sign up or sign in using Email, Google
+            Sign-In, or Sign in with Apple (iOS), Google Firebase Authentication processes your email
+            address, optional display name, account ID, and session credentials.
           </li>
           <li>
-            <strong>Cloud Firestore Backup (Strictly Opt-In, Default OFF):</strong> Cloud Sync is
-            <strong>disabled by default</strong>. Worship data is uploaded only if a signed-in
-            member enables <em>Settings &gt; Account and profile &gt; Optional cloud sync</em> and
-            confirms the explicit consent dialog explaining religious-data sensitivity and cross-border
-            transfer. The Firestore database is hosted in <strong>Frankfurt, Germany
-            (<code>europe-west3</code>)</strong>.
-            <ul>
-              <li>
-                <strong>Stored documents:</strong> <code>/users/{uid}</code> stores only
-                <code>displayName</code>, <code>updatedAt</code>, <code>cloudSyncOptIn</code>, and
-                <code>appVersion</code>; <code>/users/{uid}/backups/latest</code> stores
-                <code>uid</code> and the compressed backup payload (<code>MIKAT1:</code> gzip +
-                base64url JSON, max 512 KB) containing worship logs and app settings.
-              </li>
-              <li>
-                <strong>Turning OFF Cloud Sync &amp; deleting cloud backups:</strong> Turning OFF
-                <em>Optional cloud sync</em> stops future uploads and prompts you whether to delete
-                your existing <code>/users/{uid}/backups/latest</code> backup immediately. You can
-                also use the dedicated <em>Delete cloud backup</em> action in Account settings
-                without deleting your account.
-              </li>
-              <li>
-                <strong>Encryption accuracy:</strong> Cloud backups are protected in transit via
-                HTTPS/TLS and at rest via Google-managed encryption. Client-side end-to-end
-                encryption (E2EE) is not implemented. Owner-only Firestore rules restrict document
-                access strictly to <code>request.auth.uid == uid</code>.
-              </li>
-            </ul>
+            <strong>Cloud sync (OFF by default):</strong> Worship records and app preferences are
+            backed up to Google Cloud Firestore (Frankfurt, Germany) only if you give separate explicit
+            consent in <em>Privacy preferences</em> or <em>Account &amp; profile</em>.
           </li>
           <li>
-            <strong>Firebase Crashlytics (Opt-In, Default OFF):</strong> Crash reporting is disabled
-            in <code>AndroidManifest.xml</code>
-            (<code>firebase_crashlytics_collection_enabled="false"</code>) and starts
-            <strong>OFF</strong> by default in Settings. Only if you enable the crash-reporting
-            toggle (currently labeled <em>"Anonim çökme raporları" / "Anonymous crash reports"</em>
-            in Settings) are technical stack traces and limited non-PII keys
-            (<code>app_version</code>, <code>env</code>, <code>app_check_provider</code>) sent.
-            Mikat never calls <code>setUserIdentifier</code> and scrubs emails, GPS coordinates,
-            tokens, and matching worship/city strings client-side; however, <strong>Crashlytics
-            reports are not guaranteed to be completely anonymous</strong>. The Firebase Crashlytics
-            SDK generates a pseudonymous Installation UUID, collects device/OS telemetry and
-            transport IP address, and unstructured native stack traces may contain technical details
-            not caught by regex scrubbing. Turning the toggle OFF disables future collection and
-            deletes unsent local reports.
-          </li>
-          <li>
-            <strong>Firebase App Check:</strong> Generates Play Integrity (release) or Debug
-            attestation tokens to help protect backend APIs; device integrity signals may be
-            processed by Google.
-          </li>
-          <li>
-            <strong>Firebase Analytics Disabled:</strong> Not included in <code>pubspec.yaml</code>
-            and explicitly deactivated in <code>AndroidManifest.xml</code>
-            (<code>firebase_analytics_collection_deactivated="true"</code>,
-            <code>google_analytics_adid_collection_enabled="false"</code>).
+            <strong>Withdrawing consent:</strong> You may turn off cloud sync at any time and delete
+            your existing cloud backup in one tap without deleting your account.
           </li>
         </ul>
       </section>
 
       <section id="en-location" class="card">
-        <span class="badge badge-active">Currently Active Processing</span>
-        <h2>4. Location Permissions &amp; Usage</h2>
+        <h2>3. Location &amp; External Services</h2>
         <ul>
           <li>
-            <strong>Foreground-only permissions:</strong> Mikat may request coarse
-            (<code>ACCESS_COARSE_LOCATION</code>) and fine (<code>ACCESS_FINE_LOCATION</code>)
-            foreground location permissions. <strong>Background location
-            (<code>ACCESS_BACKGROUND_LOCATION</code>) is never requested or used.</strong> You can
-            decline location access and pick any city manually.
+            <strong>Location permission:</strong> Used solely to calculate prayer times, Qibla
+            direction, and optional local weather. You can also select a city manually without granting
+            location permission.
           </li>
           <li>
-            <strong>Purpose:</strong> Location coordinates are used solely to calculate prayer
-            times, Qibla bearing, local weather, and time zone detection (via Android
-            Geocoder and AlAdhan outside Türkiye). Location is never used for advertising targeting.
+            <strong>Data minimization:</strong> Coordinates sent to external prayer-time or weather
+            services are rounded to reduced precision; your exact street location is not transmitted.
+          </li>
+          <li>
+            <strong>External content providers:</strong> Prayer times (AlAdhan), optional weather
+            (MET Norway via Cloudflare proxy), optional Quran translations/audio (AlQuran Cloud,
+            QuranEnc, Islamic Network), and currency rates for the Zakat calculator (Frankfurter) are
+            queried only when you use those features. Network providers may process your IP address.
           </li>
         </ul>
       </section>
 
-      <section id="en-apis" class="card">
-        <span class="badge badge-active">Currently Active Processing</span>
-        <h2>5. Third-Party APIs &amp; External Services</h2>
-        <p>
-          Requests are sent to external services only when needed by the feature you use. Mikat does
-          not attach your account profile or worship history to these APIs; however, standard
-          internet routing exposes your IP address and network headers to destination servers.
-        </p>
+      <section id="en-crash" class="card">
+        <h2>4. Crash Reports &amp; App Security</h2>
+        <ul>
+          <li>
+            <strong>Technical crash reports (OFF by default):</strong> Only if explicitly enabled in
+            Settings, error stack traces, app version, device model, and an installation identifier are
+            sent to Google Firebase Crashlytics. Email addresses, coordinates, and worship content are
+            masked.
+          </li>
+          <li>
+            <strong>No behavioral analytics:</strong> Mikat does not run behavioral analytics SDKs.
+          </li>
+          <li>
+            <strong>Integrity protection:</strong> Firebase App Check and Cloudflare API rate limiting
+            help protect the service from abuse.
+          </li>
+        </ul>
+      </section>
+
+      <section id="en-ads" class="card">
+        <h2>5. Ads &amp; In-App Purchases</h2>
+        <ul>
+          <li>
+            <strong>Non-personalized ads:</strong> Ads may be shown only to free users when enabled
+            and permitted under applicable consent and privacy settings via Google AdMob and Google UMP.
+            Only non-personalized ads are requested; religious data is never shared with ad networks.
+            Users in the EEA/UK/Switzerland can update consent choices anytime via privacy options.
+          </li>
+          <li>
+            <strong>Ad-free experience:</strong> Active Mikat Plus subscribers and Ad-Free Lifetime
+            holders see no ads and the ad SDK is not initialized.
+          </li>
+          <li>
+            <strong>Purchase verification:</strong> Payments are processed by Google Play or Apple App
+            Store; payment card details never reach Mikat servers. Store receipts are verified via
+            Sarpion’s Cloudflare API to manage entitlements.
+          </li>
+        </ul>
+      </section>
+
+      <section id="en-legal" class="card">
+        <h2>6. Legal Bases &amp; International Data Transfers</h2>
         <div class="table-wrap">
           <table>
             <thead>
               <tr>
-                <th>Service / Provider</th>
-                <th>Purpose</th>
-                <th>Data Sent &amp; Notes</th>
+                <th>Processing Activity</th>
+                <th>Legal Basis (GDPR / Turkish KVKK)</th>
               </tr>
             </thead>
             <tbody>
               <tr>
-                <td><strong>AlAdhan API</strong><br /><code>api.aladhan.com</code></td>
-                <td>Monthly prayer timetables &amp; time zone lookup outside Türkiye</td>
-                <td>
-                  City/country or coordinates rounded to 4 decimals, plus calculation parameters
-                  (such as Diyanet calculation method <code>method=13</code> / <code>DIYANET</code>
-                  or regional methods). Prayer times are fetched from AlAdhan using those calculation
-                  methods rather than a direct connection to Diyanet servers.
-                </td>
+                <td>Account creation &amp; sign-in</td>
+                <td>Contract performance (GDPR Art. 6(1)(b) · KVKK Art. 5/2-c)</td>
               </tr>
               <tr>
-                <td>
-                  <strong>Mikat Weather Proxy</strong><br />
-                  <code>mikat-weather.muhammedeminsarp.workers.dev</code><br />
-                  → <strong>MET Norway</strong> (<code>api.met.no</code>)
-                </td>
-                <td>Home, widget &amp; Atmosphere weather forecast</td>
-                <td>
-                  Coordinates rounded to 4 decimals go to our Cloudflare Workers proxy, which strips
-                  client auth/cookie/ID headers, temporarily processes IP address in memory for
-                  rate limiting, rounds coordinates to a 2-decimal grid, and fetches cached
-                  forecasts from MET Norway Locationforecast 2.0 (CC BY 4.0).
-                </td>
+                <td>Optional cloud worship backup</td>
+                <td>Separate explicit consent — OFF by default (GDPR Art. 6(1)(a), 9(2)(a) · KVKK Art. 6/3-a)</td>
               </tr>
               <tr>
-                <td><strong>Mikat API Worker (Cloudflare Workers)</strong><br /><code>mikat-api.muhammedeminsarp.workers.dev</code></td>
-                <td>Receipt verification (Google Play / Apple StoreKit), entitlement sync, and account deletion</td>
-                <td>
-                  Processes Firebase ID tokens, store purchase tokens/JWS records, and technical
-                  network/IP metadata for rate limiting and Worker observability.
-                </td>
+                <td>Purchase &amp; subscription verification</td>
+                <td>Contract &amp; legal obligation (GDPR Art. 6(1)(b), (c) · KVKK Art. 5/2-c, ç)</td>
               </tr>
               <tr>
-                <td>
-                  <strong>AlQuran Cloud</strong> (<code>api.alquran.cloud</code>),<br />
-                  <strong>QuranEnc</strong> (<code>quranenc.com</code>),<br />
-                  <strong>Islamic Network CDN</strong> (<code>cdn.islamic.network</code>)
-                </td>
-                <td>Optional downloadable translations, tafsirs &amp; audio recitations</td>
-                <td>
-                  The complete Arabic Uthmani Quran text (114 surahs, Tanzil) is bundled offline.
-                  External requests occur only when downloading optional translations/tafsirs or
-                  streaming/downloading recitations.
-                </td>
+                <td>Technical crash reports &amp; ads</td>
+                <td>Separate user preference / consent — OFF by default (GDPR Art. 6(1)(a) · KVKK Art. 5/1)</td>
               </tr>
               <tr>
-                <td><strong>Frankfurter API</strong><br /><code>api.frankfurter.app</code></td>
-                <td>Optional FX rates in Zakat calculator</td>
-                <td>
-                  Currency codes only (ECB reference rates); manual offline rates are supported.
-                </td>
+                <td>Security &amp; abuse prevention</td>
+                <td>Legitimate interest (GDPR Art. 6(1)(f) · KVKK Art. 5/2-f)</td>
               </tr>
             </tbody>
           </table>
         </div>
-      </section>
-
-      <section id="en-ads" class="card">
-        <span class="badge badge-planned">SDK Integrated · Live Commercial Ads Pending Approval</span>
-        <h2>6. Advertising (Google AdMob) &amp; Consent (Google UMP)</h2>
-        <ul>
-          <li>
-            <strong>Current build status:</strong> Google Mobile Ads
-            (<code>play-services-ads:25.5.0</code>) and Google UMP
-            (<code>user-messaging-platform:4.0.0</code>) SDKs are integrated with
-            <code>DELAY_APP_MEASUREMENT_INIT="true"</code>. <strong>Live commercial ads remain
-            disabled by default</strong> (<code>MIKAT_LIVE_ADS_APPROVED=false</code>); until AdMob
-            account/app approval and explicit release activation, ad-enabled test builds serve only
-            Google’s official test ad units (and ad-free beta builds using
-            <code>ad_provider=none</code> never initialize the SDK).
-          </li>
-          <li>
-            <strong>Data that may be processed by AdMob and UMP:</strong> In builds where the ad
-            module is active (during test-ad builds or once live commercial ads are enabled), Google
-            Mobile Ads and UMP SDKs may transmit and process:
-            <ul>
-              <li><strong>IP address:</strong> Network routing, coarse location (including UMP consent-region detection), and invalid traffic/fraud prevention.</li>
-              <li><strong>Advertising ID &amp; device identifiers:</strong> Android Advertising ID (AAID), App Set ID, device model, OS version, and screen metrics.</li>
-              <li><strong>Technical diagnostics &amp; performance data:</strong> Ad SDK crash, latency, and ad-load error telemetry.</li>
-              <li><strong>Ad interaction data:</strong> Impressions, clicks, frequency capping signals, aggregated reporting, and fraud detection metrics.</li>
-            </ul>
-          </li>
-          <li>
-            <strong>Important notice on non-personalized ads (<code>npa=1</code>):</strong> Mikat
-            requests strictly <strong>non-personalized ads (<code>npa=1</code>)</strong> and
-            <code>MAX_AD_CONTENT_RATING_G</code>. <strong>However, non-personalized ads do not
-            mean zero data collection:</strong> <code>npa=1</code> disables behavioral/interest
-            ad targeting profiles, while Google may still process IP addresses, advertising/device
-            identifiers, technical diagnostics, and ad interaction data for contextual ad delivery,
-            frequency capping, aggregated measurement, and fraud prevention.
-          </li>
-          <li>
-            <strong>Religious sensitivity, sacred screens &amp; Plus protection:</strong>
-            <ul>
-              <li>
-                Religious beliefs and worship logs are never used for ad targeting or shared with ad
-                networks.
-              </li>
-              <li>
-                Ad slots are limited to non-worship surfaces (anchored/settings banners and
-                frequency-capped <strong>Interstitial</strong> ads at natural screen transitions).
-                There are no Rewarded or App Open ads.
-              </li>
-              <li>
-                Strictly blocked on Quran reader, Qibla, Dhikr/Zikirmatik, Duas, Ezber, Worship
-                Guides, and during Adhan or Quran audio playback.
-              </li>
-              <li>
-                Completely disabled (zero SDK initialization, zero requests) for Mikat Plus /
-                Ad-Free users.
-              </li>
-            </ul>
-          </li>
-          <li>
-            <strong>Google UMP consent flow:</strong> When ads are enabled for free users, UMP
-            checks consent status before mounting ad views. EEA/UK/Switzerland users can reopen
-            privacy options anytime via <em>Settings &gt; Ad and privacy preferences</em>. Learn how
-            Google uses data at
-            <a href="https://policies.google.com/technologies/partner-sites" rel="noopener noreferrer">https://policies.google.com/technologies/partner-sites</a>.
-          </li>
-        </ul>
-      </section>
-
-      <section id="en-planned" class="card">
-        <span class="badge badge-planned">Planned (Not Yet Active)</span>
-        <h2>7. Planned Pre-Commercial Features Not Active Yet</h2>
-        <p>
-          While client bridges exist in the codebase, the following processing is
-          <strong>not active</strong> in the current distribution:
+        <p style="margin-top: 12px;">
+          <strong>International transfers:</strong> Cloud Firestore is hosted in Frankfurt, Germany.
+          However, Google (Firebase, AdMob/UMP), Apple (App Store, Sign in with Apple), Cloudflare, and
+          external providers listed in Section 3 may process data outside Turkey or the EEA (including
+          the United States and global edge networks). Formal cross-border transfer safeguard
+          confirmations with certain global providers remain in progress; optional cloud, crash
+          reporting, advertising, and external services remain disabled by default unless applicable
+          safeguards and user preferences are in place.
         </p>
-        <div class="callout callout-planned">
-          <ul>
-            <li>
-              <strong>Live Commercial AdMob Serving:</strong> Activates only after AdMob review and
-              explicit release toggle.
-            </li>
-            <li>
-              <strong>Google Play Billing &amp; Apple StoreKit (Mikat Plus &amp; Lifetime Ad-Free):</strong>
-              Client bridges (<code>billing-ktx:9.1.0</code> on Android, StoreKit on iOS) and
-              Cloudflare Workers receipt verification
-              (<code>mikat-api.muhammedeminsarp.workers.dev</code>) are implemented; live commercial
-              sales activate upon store release.
-            </li>
-            <li>
-              <strong>Remote Configuration &amp; Admin Verification Endpoints:</strong> Production
-              remote-config and admin verification endpoints are inactive in the current build.
-            </li>
-          </ul>
-        </div>
       </section>
 
       <section id="en-deletion" class="card">
-        <span class="badge badge-active">User Rights &amp; Controls</span>
-        <h2>8. Data Export, Deletion &amp; KVKK / GDPR Rights</h2>
+        <h2>7. Retention, Export &amp; Account Deletion</h2>
         <ul>
           <li>
-            <strong>JSON Export:</strong> Export your local worship data anytime from
-            <em>Settings &gt; Account and profile &gt; Export data</em>.
+            <strong>Data export:</strong> Export your local records as JSON anytime under
+            <em>Settings &gt; Account &amp; profile &gt; Export data</em>.
           </li>
           <li>
-            <strong>In-App Permanent Deletion:</strong> <em>Settings &gt; Account and profile &gt;
-            Delete account and data</em> calls <code>/v1/account/delete</code> to erase your
-            Firestore profile, backups, and entitlements, then permanently deletes your Firebase
-            Authentication account (attempting Apple token revocation for Sign in with Apple). For
-            anti-fraud and store purchase recovery, <code>billingTokens</code> is stripped of PII
-            to a one-way hashed receipt key with <code>accountDeleted: true</code>, and the
-            <code>accountDeletions</code> receipt is purged automatically after 24 hours. Clearing
-            on-device data (prayer logs, qada, dhikr, fasting, ezber, calendar
-            reminders, and location keys) is offered as a separate checkbox.
+            <strong>Permanent account deletion:</strong> Delete your account permanently in-app under
+            <em>Settings &gt; Account &amp; profile &gt; Delete account</em> or via the
+            <a href="https://sarpion.muhammedeminsarp.workers.dev/delete-account/">web account
+            deletion page</a>. Deletion permanently removes your authentication account, profile, cloud
+            backups, and entitlement records. You may also choose to wipe local worship and location
+            data on the device.
           </li>
           <li>
-            <strong>Deleting Cloud Backups Without Deleting Your Account:</strong> In <em>Settings
-            &gt; Account and profile</em>, turning OFF Cloud Sync offers immediate cloud backup
-            deletion, and a dedicated <em>Delete cloud backup</em> button is available anytime.
+            <strong>Limited post-deletion technical records:</strong> To prevent fraud and enable
+            purchase recovery on the same store account, a one-way anonymized purchase-integrity key
+            (with all personal identifiers stripped) is retained. A temporary deletion confirmation
+            record used for network retry safety is automatically purged within <strong>24 hours</strong>.
           </li>
           <li>
-            <strong>Your Rights (KVKK Art. 11 &amp; GDPR Art. 15–22):</strong> Where applicable
-            under Turkish KVKK or GDPR/UK GDPR, you have the right to request access, confirmation
-            of processing, rectification, erasure, restriction of processing, data portability (JSON
-            export), objection, and withdrawal of consent (for Cloud Sync, optional Crashlytics, or
-            ad consent) at any time without affecting prior lawful processing. You also have the
-            right to lodge a complaint with a competent supervisory authority (such as the Turkish
-            Personal Data Protection Authority — KVKK, or an EU/UK data protection authority). Contact:
-            <a href="mailto:sarpiondev@gmail.com">sarpiondev@gmail.com</a>.
+            <strong>Retention periods:</strong> Local data remains until you clear it or uninstall the
+            app. Cloud backups remain until you remove them or delete your account. When enabled, crash
+            reports and server security logs follow the standard short retention windows of the
+            respective provider.
           </li>
         </ul>
       </section>
 
-      <section id="en-transfers" class="card">
-        <span class="badge badge-active">Transfers &amp; Retention</span>
-        <h2>9. International Data Transfers &amp; Retention</h2>
-        <ul>
-          <li>
-            <strong>Transfer destinations:</strong> Cloud Firestore is hosted in Frankfurt, Germany
-            (<code>europe-west3</code>), while Firebase Authentication, optional Crashlytics, App
-            Check, Google Sign-In, AdMob/UMP (when active), Cloudflare Workers proxy, and the APIs
-            listed in Section 5 may process data on servers in the EU, United States, or globally.
-          </li>
-          <li>
-            <strong>Transfer legal mechanisms (current beta disclosure):</strong> During this
-            pre-commercial beta stage, formal KVKK Art. 9 cross-border mechanisms (such as executed
-            Standard Contractual Clauses notified to the Turkish Personal Data Protection Authority)
-            and verified commercial GDPR Chapter V transfer documentation (such as finalized vendor
-            DPA/SCC/TIA verification) have not yet been completed and are not claimed as active
-            guarantees here. Responses from Google and Cloudflare to KVKK transfer requests are pending. All cloud-based features (accounts, cloud backup, optional crash
-            reports) remain strictly optional, and commercial transfer safeguards will be finalized
-            and documented here prior to commercial release.
-          </li>
-          <li>
-            <strong>Retention:</strong> Local data remains on your device until cleared or
-            uninstalled. Cloud Firestore backups remain until you delete your cloud backup or
-            account. Post-deletion <code>accountDeletions</code> receipts are purged within 24
-            hours; anonymized <code>billingTokens</code> keys are retained only for purchase
-            integrity/recovery. If Crashlytics is enabled, reports follow Firebase Crashlytics’
-            default 90-day retention; Cloudflare Workers observability logs follow Cloudflare’s
-            free-tier log retention window.
-          </li>
-        </ul>
-      </section>
-
-      <section id="en-contact" class="card">
-        <h2>10. Children’s Privacy, Changes &amp; Contact</h2>
+      <section id="en-rights" class="card">
+        <h2>8. Your Rights, Children’s Privacy &amp; Contact</h2>
         <p>
-          Mikat is not directed to children under 13 (or the equivalent minimum age in your
-          jurisdiction) and does not knowingly collect personal data from children. If you believe
-          a child has provided personal data, please contact us for prompt deletion.
+          Under GDPR Articles 15–22 and Turkish KVKK Article 11, you have the right to access, correct,
+          delete, restrict, export (portability), or object to processing of your personal data, and to
+          withdraw consent at any time without affecting prior lawful processing. You also have the
+          right to lodge a complaint with your local data protection authority.
         </p>
         <p>
-          Updates to this policy will be posted on this page with an updated revision date. Contact:
-          <a href="mailto:sarpiondev@gmail.com">sarpiondev@gmail.com</a>.
+          Mikat is not directed at children under 13 (or the applicable age of digital consent in your
+          jurisdiction) and does not knowingly collect personal data from children.
+        </p>
+        <p>
+          For any privacy inquiry or request, contact the Data Controller, <strong>Muhammed Emin Sarp
+          (Sarpion)</strong>, at <a href="mailto:sarpiondev@gmail.com">sarpiondev@gmail.com</a>.
         </p>
       </section>
     </section>
-
-    <footer>
-      <p>
-        Mikat · Sarpion · <a href="https://exelitys.github.io/mikat-privacy/">https://exelitys.github.io/mikat-privacy/</a> ·
-        <a href="mailto:sarpiondev@gmail.com">sarpiondev@gmail.com</a>
-      </p>
-    </footer>
   </main>
+
+  <footer>
+    Mikat · Data Controller / Veri Sorumlusu: Muhammed Emin Sarp (Sarpion) ·
+    <a href="mailto:sarpiondev@gmail.com">sarpiondev@gmail.com</a> ·
+    <a href="https://sarpion.muhammedeminsarp.workers.dev/delete-account/">Hesap Silme / Account Deletion</a>
+  </footer>
 
   <script>
     (function () {
@@ -1422,34 +675,19 @@
       var btnEn = document.getElementById('btn-en');
       var panelTr = document.getElementById('panel-tr');
       var panelEn = document.getElementById('panel-en');
-
-      function setLang(lang, updateHash) {
+      function setLang(lang) {
         var isEn = lang === 'en';
         panelTr.hidden = isEn;
         panelEn.hidden = !isEn;
         btnTr.setAttribute('aria-pressed', String(!isEn));
         btnEn.setAttribute('aria-pressed', String(isEn));
         document.documentElement.lang = isEn ? 'en' : 'tr';
-        if (updateHash && window.history && window.history.replaceState) {
-          window.history.replaceState(null, '', isEn ? '#en' : '#tr');
-        }
       }
-
-      btnTr.addEventListener('click', function () {
-        setLang('tr', true);
-      });
-      btnEn.addEventListener('click', function () {
-        setLang('en', true);
-      });
-
-      var hash = (window.location.hash || '').toLowerCase();
-      if (hash === '#en' || hash.indexOf('#en-') === 0) {
-        setLang('en', false);
-      } else if (hash === '#tr' || hash.indexOf('#tr-') === 0) {
-        setLang('tr', false);
-      } else {
-        var navLang = (navigator.language || '').toLowerCase();
-        setLang(navLang.indexOf('tr') === 0 ? 'tr' : 'en', false);
+      btnTr.addEventListener('click', function () { setLang('tr'); });
+      btnEn.addEventListener('click', function () { setLang('en'); });
+      var q = new URLSearchParams(window.location.search).get('lang');
+      if (q === 'en' || (!q && (navigator.language || '').toLowerCase().startsWith('en'))) {
+        setLang('en');
       }
     })();
   </script>
